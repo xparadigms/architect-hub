@@ -1,0 +1,102 @@
+import Link from 'next/link';
+import Photo from '@/components/Photo';
+import { ArchitectCard, BuildingCard } from '@/components/Cards';
+import { NewsItem } from '@/components/News';
+import { architects, buildings, movements, tracks, getBuilding, getArchitect, imageFor, buildingCard, architectCard } from '@/lib/data';
+import { getNews } from '@/lib/feeds';
+
+export const revalidate = 900;
+
+function Feature({ id }) {
+  const b = getBuilding(id);
+  return (
+    <Link href={`/buildings/${b.id}`} className="feature">
+      <Photo src={imageFor(b)?.full} alt={b.name} label={b.name} ratio="16 / 10" eager />
+      <div className="feature-body">
+        <p className="eyebrow">In-depth analysis · {b.city}, {b.year}</p>
+        <h3>{b.name}</h3>
+        <p>{b.summary}</p>
+        <span className="more">Read the analysis →</span>
+      </div>
+    </Link>
+  );
+}
+
+export default async function Home() {
+  const news = await getNews();
+  const more = ['fallingwater', 'church-of-the-light', 'centre-pompidou', 'therme-vals', 'salk-institute', 'gando-primary-school'];
+  const people = ['tadao-ando', 'heatherwick-studio', 'jorn-utzon', 'zaha-hadid'];
+  return (
+    <>
+      <section className="hero">
+        <div className="wrap">
+          <p className="eyebrow">A study companion for architecture</p>
+          <h1>Learn to read buildings. Keep up with what’s being built.</h1>
+          <p className="lede">
+            {buildings.length} building analyses, {architects.length} architects and studios, {movements.length} movements and a live news feed, organised so you can study in order and track your progress.
+          </p>
+          <p className="hero-actions">
+            <Link className="btn primary" href="/study#start">Start with ten buildings</Link>
+            <Link className="btn" href="/latest">See the latest news</Link>
+          </p>
+        </div>
+      </section>
+
+      <section className="wrap section">
+        <div className="section-head">
+          <h2>Featured analyses</h2>
+          <Link href="/buildings">All {buildings.length} buildings →</Link>
+        </div>
+        <div className="features">
+          <Feature id="sydney-opera-house" />
+          <Feature id="azabudai-hills" />
+        </div>
+        <div className="grid section-gap">
+          {more.map((id) => <BuildingCard key={id} b={buildingCard(getBuilding(id))} />)}
+        </div>
+      </section>
+
+      <section className="wrap section">
+        <div className="section-head">
+          <h2>Architects and studios</h2>
+          <Link href="/architects">All {architects.length} →</Link>
+        </div>
+        <div className="grid grid-4">
+          {people.map((id) => <ArchitectCard key={id} a={architectCard(getArchitect(id))} />)}
+        </div>
+      </section>
+
+      <section className="wrap section two-col wide-gap">
+        <div>
+          <div className="section-head">
+            <h2>Latest</h2>
+            <Link href="/latest">More news →</Link>
+          </div>
+          {news.items.length ? (
+            <div className="news-list">
+              {news.items.slice(0, 6).map((i) => <NewsItem key={i.link} item={i} compact />)}
+            </div>
+          ) : (
+            <p className="empty">The news feeds could not be reached just now. <Link href="/latest">Open the sources directly →</Link></p>
+          )}
+        </div>
+        <div>
+          <div className="section-head">
+            <h2>Study tracks</h2>
+            <Link href="/study">Your progress →</Link>
+          </div>
+          <ul className="track-list">
+            {tracks.map((t) => (
+              <li key={t.id}>
+                <Link href={`/study#${t.id}`}>
+                  <strong>{t.name}</strong>
+                  <span className="muted small">{t.b.length} buildings. {t.blurb}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    </>
+  );
+}

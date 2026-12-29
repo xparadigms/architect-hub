@@ -1,0 +1,422 @@
+{
+ "Sydney Opera House": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Sydney_opera_house_side_view.jpg/500px-Sydney_opera_house_side_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Sydney_opera_house_side_view.jpg/1280px-Sydney_opera_house_side_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Sydney_Opera_House"
+ },
+ "Azabudai Hills": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Azabudai_Hills_%28Garden_Plaza_B%2C_towers%2C_and_sign%3B_2025-11-06%29.jpg/500px-Azabudai_Hills_%28Garden_Plaza_B%2C_towers%2C_and_sign%3B_2025-11-06%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 500,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Azabudai_Hills_%28Garden_Plaza_B%2C_towers%2C_and_sign%3B_2025-11-06%29.jpg/1280px-Azabudai_Hills_%28Garden_Plaza_B%2C_towers%2C_and_sign%3B_2025-11-06%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Azabudai_Hills"
+ },
+ "Fallingwater": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Fallingwater3.jpg/500px-Fallingwater3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 328,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Fallingwater3.jpg/1280px-Fallingwater3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Fallingwater"
+ },
+ "Barcelona Pavilion": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/The_Barcelona_Pavilion%2C_Barcelona%2C_2010.jpg/500px-The_Barcelona_Pavilion%2C_Barcelona%2C_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 335,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/The_Barcelona_Pavilion%2C_Barcelona%2C_2010.jpg/1280px-The_Barcelona_Pavilion%2C_Barcelona%2C_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Barcelona_Pavilion"
+ },
+ "Sagrada Família": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg/500px-Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 750,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg/1280px-Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+ },
+ "Salk Institute for Biological Studies": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Salk_Institute_2.jpg/500px-Salk_Institute_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 375,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Salk_Institute_2.jpg/1280px-Salk_Institute_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Salk_Institute_for_Biological_Studies"
+ },
+ "Church of the Light": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Ibaraki_Kasugaoka_Church_light_cross.jpg/500px-Ibaraki_Kasugaoka_Church_light_cross.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 375,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Ibaraki_Kasugaoka_Church_light_cross.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Church_of_the_Light"
+ },
+ "Guggenheim Museum Bilbao": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg/500px-Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg/1280px-Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Guggenheim_Museum_Bilbao"
+ },
+ "Centre Pompidou": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/0_Centre_Georges-Pompidou_-_1986_Paris.JPG/500px-0_Centre_Georges-Pompidou_-_1986_Paris.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 374,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/0_Centre_Georges-Pompidou_-_1986_Paris.JPG/1280px-0_Centre_Georges-Pompidou_-_1986_Paris.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:0_Centre_Georges-Pompidou_-_1986_Paris.JPG"
+ },
+ "Therme Vals": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Therme_Vals_facade%2C_Vals%2C_Graub%C3%BCnden%2C_Switzerland_-_20051009.jpg/500px-Therme_Vals_facade%2C_Vals%2C_Graub%C3%BCnden%2C_Switzerland_-_20051009.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 332,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/8/85/Therme_Vals_facade%2C_Vals%2C_Graub%C3%BCnden%2C_Switzerland_-_20051009.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Therme_Vals_facade,_Vals,_Graub%C3%BCnden,_Switzerland_-_20051009.jpg"
+ },
+ "Pantheon, Rome": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Pantheon_%28Rome%29_-_Right_side_and_front.jpg/500px-Pantheon_%28Rome%29_-_Right_side_and_front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 403,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Pantheon_%28Rome%29_-_Right_side_and_front.jpg/1280px-Pantheon_%28Rome%29_-_Right_side_and_front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Pantheon,_Rome"
+ },
+ "Hagia Sophia": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hagia_Sophia_%28228968325%29.jpeg/500px-Hagia_Sophia_%28228968325%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 302,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hagia_Sophia_%28228968325%29.jpeg/1280px-Hagia_Sophia_%28228968325%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Hagia_Sophia"
+ },
+ "Taj Mahal": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/500px-Taj_Mahal_%28Edited%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 329,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/1280px-Taj_Mahal_%28Edited%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Taj_Mahal"
+ },
+ "Seagram Building": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Seagram_Building_%2835098307116%29.jpg/500px-Seagram_Building_%2835098307116%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 500,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Seagram_Building_%2835098307116%29.jpg/1280px-Seagram_Building_%2835098307116%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Seagram_Building"
+ },
+ "Solomon R. Guggenheim Museum": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Solomon_R._Guggenheim_Museum_%2848059131351%29.jpg/500px-Solomon_R._Guggenheim_Museum_%2848059131351%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 281,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Solomon_R._Guggenheim_Museum_%2848059131351%29.jpg/1280px-Solomon_R._Guggenheim_Museum_%2848059131351%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Solomon_R._Guggenheim_Museum"
+ },
+ "Yoyogi National Gymnasium": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Kokuritsu_Yoyogi_Ky%C5%8Dgij%C5%8D_1.jpg/500px-Kokuritsu_Yoyogi_Ky%C5%8Dgij%C5%8D_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Kokuritsu_Yoyogi_Ky%C5%8Dgij%C5%8D_1.jpg/1280px-Kokuritsu_Yoyogi_Ky%C5%8Dgij%C5%8D_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Yoyogi_National_Stadium"
+ },
+ "National Congress Palace": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/National_Congress_of_Brazil.jpg/500px-National_Congress_of_Brazil.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 375,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/9/93/National_Congress_of_Brazil.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/National_Congress_Palace"
+ },
+ "SESC Pompeia": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Lina_Bo_Bardi%2C_SESC_Pomp%C3%A9ia_%285391718290%29.jpg/500px-Lina_Bo_Bardi%2C_SESC_Pomp%C3%A9ia_%285391718290%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 375,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Lina_Bo_Bardi%2C_SESC_Pomp%C3%A9ia_%285391718290%29.jpg/1280px-Lina_Bo_Bardi%2C_SESC_Pomp%C3%A9ia_%285391718290%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/SESC_Pompeia"
+ },
+ "HSBC Building (Hong Kong)": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/HK_HSBC_Main_Building_2008.jpg/500px-HK_HSBC_Main_Building_2008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 617,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/3/38/HK_HSBC_Main_Building_2008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/HSBC_Building_(Hong_Kong)"
+ },
+ "Sendai Mediatheque": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Sendai_Mediatheque_2009.jpg/500px-Sendai_Mediatheque_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 747,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/1/14/Sendai_Mediatheque_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Sendai_Mediatheque"
+ },
+ "21st Century Museum of Contemporary Art, Kanazawa": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/21st_Century_Museum_of_Contemporary_Art%2C_Kanazawa011.jpg/500px-21st_Century_Museum_of_Contemporary_Art%2C_Kanazawa011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/21st_Century_Museum_of_Contemporary_Art%2C_Kanazawa011.jpg/1280px-21st_Century_Museum_of_Contemporary_Art%2C_Kanazawa011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/21st_Century_Museum_of_Contemporary_Art,_Kanazawa"
+ },
+ "Elbphilharmonie": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Elbphilharmonie_2025.jpg/500px-Elbphilharmonie_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Elbphilharmonie_2025.jpg/1280px-Elbphilharmonie_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Elbphilharmonie"
+ },
+ "CCTV Headquarters": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/China_Central_Television_HQ%2C_from_China_World_Trade_Centre_%28Cropped%29.jpg/500px-China_Central_Television_HQ%2C_from_China_World_Trade_Centre_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 484,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/China_Central_Television_HQ%2C_from_China_World_Trade_Centre_%28Cropped%29.jpg/1280px-China_Central_Television_HQ%2C_from_China_World_Trade_Centre_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/CCTV_Headquarters"
+ },
+ "Little Island at Pier 55": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Little_Island_at_Pier_55.jpg/500px-Little_Island_at_Pier_55.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 376,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Little_Island_at_Pier_55.jpg/1280px-Little_Island_at_Pier_55.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Little_Island_at_Pier_55"
+ },
+ "Luis Barragán House and Studio": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Luis_Barrag%C3%A1n_House_and_Studio-115242.jpg/500px-Luis_Barrag%C3%A1n_House_and_Studio-115242.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 667,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/9/94/Luis_Barrag%C3%A1n_House_and_Studio-115242.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Luis_Barrag%C3%A1n_House_and_Studio"
+ },
+ "Villa Mairea": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/4Y1A7841_Alvar_Aalto%2C_Finland_%2826710745140%29.jpg/500px-4Y1A7841_Alvar_Aalto%2C_Finland_%2826710745140%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 248,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/4Y1A7841_Alvar_Aalto%2C_Finland_%2826710745140%29.jpg/1280px-4Y1A7841_Alvar_Aalto%2C_Finland_%2826710745140%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Villa_Mairea"
+ },
+ "Piscinas de Marés": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Swimming_Pool_Piscinas_de_Mar%C3%A9s_Le%C3%A7a_da_Palmeira_by_%C3%81lvaro_Siza_foto_Christian_G%C3%A4nshirt.jpg/500px-Swimming_Pool_Piscinas_de_Mar%C3%A9s_Le%C3%A7a_da_Palmeira_by_%C3%81lvaro_Siza_foto_Christian_G%C3%A4nshirt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 375,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Swimming_Pool_Piscinas_de_Mar%C3%A9s_Le%C3%A7a_da_Palmeira_by_%C3%81lvaro_Siza_foto_Christian_G%C3%A4nshirt.jpg/1280px-Swimming_Pool_Piscinas_de_Mar%C3%A9s_Le%C3%A7a_da_Palmeira_by_%C3%81lvaro_Siza_foto_Christian_G%C3%A4nshirt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Tidal_pools_of_Le%C3%A7a_de_Palmeira"
+ },
+ "Neues Museum": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Berlin_Neues_Museum_001.JPG/500px-Berlin_Neues_Museum_001.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 236,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Berlin_Neues_Museum_001.JPG/1280px-Berlin_Neues_Museum_001.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Neues_Museum"
+ },
+ "Amager Bakke": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Amager_Bakke_Copenhagen_1.jpg/500px-Amager_Bakke_Copenhagen_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 353,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Amager_Bakke_Copenhagen_1.jpg/1280px-Amager_Bakke_Copenhagen_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Amager_Bakke"
+ },
+ "Japan National Stadium": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Japan_National_Stadium_C-gate_on_2021_July_28.jpg/500px-Japan_National_Stadium_C-gate_on_2021_July_28.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 375,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Japan_National_Stadium_C-gate_on_2021_July_28.jpg/1280px-Japan_National_Stadium_C-gate_on_2021_July_28.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Japan_National_Stadium"
+ },
+ "Tadao Ando": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Tadao_Ando_2004_%284x5_cropped%29.jpg/500px-Tadao_Ando_2004_%284x5_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 627,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/8/83/Tadao_Ando_2004_%284x5_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Tadao_Ando"
+ },
+ "Thomas Heatherwick": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/cb/CREDIT_Raquel_Diniz_BO5A8061_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "w": 422,
+  "h": 632,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/c/cb/CREDIT_Raquel_Diniz_BO5A8061_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Thomas_Heatherwick"
+ },
+ "Can Lis": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Utzon_Can_Lis.jpg/500px-Utzon_Can_Lis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 375,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Utzon_Can_Lis.jpg/1280px-Utzon_Can_Lis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Can_Lis"
+ },
+ "Frank Lloyd Wright": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Frank_Lloyd_Wright_portrait.jpg/500px-Frank_Lloyd_Wright_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 638,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Frank_Lloyd_Wright_portrait.jpg/1280px-Frank_Lloyd_Wright_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Frank_Lloyd_Wright"
+ },
+ "Le Corbusier": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Le_Corbusier_%281964%29.jpg/500px-Le_Corbusier_%281964%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 500,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Le_Corbusier_%281964%29.jpg/1280px-Le_Corbusier_%281964%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Le_Corbusier"
+ },
+ "Ludwig Mies van der Rohe": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Ludwig_Mies_van_der_Rohe_in_Arts_%26_Architecture%2C_June_1960_issue.jpg/500px-Ludwig_Mies_van_der_Rohe_in_Arts_%26_Architecture%2C_June_1960_issue.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 643,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Ludwig_Mies_van_der_Rohe_in_Arts_%26_Architecture%2C_June_1960_issue.jpg/1280px-Ludwig_Mies_van_der_Rohe_in_Arts_%26_Architecture%2C_June_1960_issue.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Ludwig_Mies_van_der_Rohe"
+ },
+ "Louis Kahn": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a4/LouisKahn.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "w": 480,
+  "h": 750,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/a/a4/LouisKahn.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Louis_Kahn"
+ },
+ "Alvar Aalto": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Alvar_Aalto1.jpg/500px-Alvar_Aalto1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 660,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/2/25/Alvar_Aalto1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Alvar_Aalto"
+ },
+ "Antoni Gaudí": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Antoni_Gaudi_1878.jpg/500px-Antoni_Gaudi_1878.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 680,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Antoni_Gaudi_1878.jpg/1280px-Antoni_Gaudi_1878.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Antoni_Gaud%C3%AD"
+ },
+ "Oscar Niemeyer": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Oscar_Niemeyer_1968b.jpg/500px-Oscar_Niemeyer_1968b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 710,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/7/70/Oscar_Niemeyer_1968b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Oscar_Niemeyer"
+ },
+ "Torres de Satélite": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Torres_de_Sat%C3%A9lite_-_2.jpg/500px-Torres_de_Sat%C3%A9lite_-_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 631,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Torres_de_Sat%C3%A9lite_-_2.jpg/1280px-Torres_de_Sat%C3%A9lite_-_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Torres_de_Sat%C3%A9lite"
+ },
+ "Kenzō Tange": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/%E4%B8%B9%E4%B8%8B%E5%81%A5%E4%B8%89%E3%83%9D%E3%83%BC%E3%83%88%E3%83%AC%E3%83%BC%E3%83%88_ca.1953_%28cropped%29.jpg/500px-%E4%B8%B9%E4%B8%8B%E5%81%A5%E4%B8%89%E3%83%9D%E3%83%BC%E3%83%88%E3%83%AC%E3%83%BC%E3%83%88_ca.1953_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 702,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/3/3c/%E4%B8%B9%E4%B8%8B%E5%81%A5%E4%B8%89%E3%83%9D%E3%83%BC%E3%83%88%E3%83%AC%E3%83%BC%E3%83%88_ca.1953_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Kenz%C5%8D_Tange"
+ },
+ "I. M. Pei": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Itzhak_Perlman_with_I.M._Pei%2C_architect%2C_looking_at_model_of_NYC_Convention_Center_%2803124v%29_%28cropped%29.jpg/500px-Itzhak_Perlman_with_I.M._Pei%2C_architect%2C_looking_at_model_of_NYC_Convention_Center_%2803124v%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 668,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/3/39/Itzhak_Perlman_with_I.M._Pei%2C_architect%2C_looking_at_model_of_NYC_Convention_Center_%2803124v%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/I._M._Pei"
+ },
+ "Frank Gehry": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/75/Frank_Gehry%2C_Viljo_Revell_Centenary_reception%2C_2010_%28S2311_fl2969_it0089%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "w": 391,
+  "h": 521,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/7/75/Frank_Gehry%2C_Viljo_Revell_Centenary_reception%2C_2010_%28S2311_fl2969_it0089%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Frank_Gehry"
+ },
+ "Zaha Hadid": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Zaha_Hadid_-_Presentation_%27What_is_new%3F%27_%28cropped%29_%28cropped%29.jpg/500px-Zaha_Hadid_-_Presentation_%27What_is_new%3F%27_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 618,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Zaha_Hadid_-_Presentation_%27What_is_new%3F%27_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Zaha_Hadid"
+ },
+ "Norman Foster": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Norman_Foster_dresden_061110.jpg/500px-Norman_Foster_dresden_061110.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 631,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Norman_Foster_dresden_061110.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Norman_Foster"
+ },
+ "Renzo Piano": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Renzo_Piano%2C_portrait.jpg/500px-Renzo_Piano%2C_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 750,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Renzo_Piano%2C_portrait.jpg/1280px-Renzo_Piano%2C_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Renzo_Piano"
+ },
+ "Richard Rogers": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Richard_Rogers_-_Portrait_2008_%283x4_cropped%29.jpg/500px-Richard_Rogers_-_Portrait_2008_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 663,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Richard_Rogers_-_Portrait_2008_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Richard_Rogers"
+ },
+ "Rem Koolhaas": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Rem_Koolhaas_2013.jpg/500px-Rem_Koolhaas_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Rem_Koolhaas_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Rem_Koolhaas"
+ },
+ "Tate Modern": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Tate_Modern_-_Bankside_Power_Station.jpg/500px-Tate_Modern_-_Bankside_Power_Station.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 375,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Tate_Modern_-_Bankside_Power_Station.jpg/1280px-Tate_Modern_-_Bankside_Power_Station.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Tate_Modern"
+ },
+ "Peter Zumthor": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Peter_Zumthor-09199.jpg/500px-Peter_Zumthor-09199.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 750,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/6/64/Peter_Zumthor-09199.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Peter_Zumthor"
+ },
+ "Rolex Learning Center": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Rolex_Learning_center.jpg/500px-Rolex_Learning_center.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Rolex_Learning_center.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Rolex_Learning_Center"
+ },
+ "Kengo Kuma": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kengo_Kuma_at_Strelka_Institute.jpg/500px-Kengo_Kuma_at_Strelka_Institute.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kengo_Kuma_at_Strelka_Institute.jpg/1280px-Kengo_Kuma_at_Strelka_Institute.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Kengo_Kuma"
+ },
+ "Bjarke Ingels": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Bjarke_Ingels_in_Frankfurt.20150617.jpg/500px-Bjarke_Ingels_in_Frankfurt.20150617.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 627,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Bjarke_Ingels_in_Frankfurt.20150617.jpg/1280px-Bjarke_Ingels_in_Frankfurt.20150617.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Bjarke_Ingels"
+ },
+ "Jean Nouvel": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Jean_Nouvel_2009_Vienna_frontal.jpg/500px-Jean_Nouvel_2009_Vienna_frontal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Jean_Nouvel_2009_Vienna_frontal.jpg/1280px-Jean_Nouvel_2009_Vienna_frontal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Jean_Nouvel"
+ },
+ "Álvaro Siza Vieira": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Siza_Vieira_na_Exponor.JPG/500px-Siza_Vieira_na_Exponor.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 667,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Siza_Vieira_na_Exponor.JPG/1280px-Siza_Vieira_na_Exponor.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/%C3%81lvaro_Siza_Vieira"
+ },
+ "Toyo Ito": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Toyo_Ito_2009.jpg/500px-Toyo_Ito_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 667,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/8/81/Toyo_Ito_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Toyo_Ito"
+ },
+ "David Chipperfield": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/David_Chipperfield.JPG/500px-David_Chipperfield.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 749,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/David_Chipperfield.JPG/1280px-David_Chipperfield.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/David_Chipperfield"
+ },
+ "Diébédo Francis Kéré": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Francis_Kere%2C_2019_%28cropped%29.jpg/500px-Francis_Kere%2C_2019_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 681,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Francis_Kere%2C_2019_%28cropped%29.jpg/1280px-Francis_Kere%2C_2019_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Di%C3%A9b%C3%A9do_Francis_K%C3%A9r%C3%A9"
+ },
+ "Lina Bo Bardi": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Lina_Bo_Bardi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "w": 400,
+  "h": 600,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Lina_Bo_Bardi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Lina_Bo_Bardi"
+ }
+}

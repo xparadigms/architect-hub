@@ -1,0 +1,96 @@
+import Link from 'next/link';
+import { notFound } from 'next/navigation';
+import Photo from '@/components/Photo';
+import StudyControls from '@/components/StudyControls';
+import { ArchitectCard, BuildingCard } from '@/components/Cards';
+import { buildings, getBuilding, getArchitect, imageFor, movementsFor, tracksFor, formatYear, buildingCard, architectCard } from '@/lib/data';
+
+export const dynamicParams = false;
+export const generateStaticParams = () => buildings.map((b) => ({ id: b.id }));
+
+export async function generateMetadata({ params }) {
+  const b = getBuilding((await params).id);
+  return b ? { title: `${b.name} (${formatYear(b.year)})`, description: b.summary } : {};
+}
+
+export default async function BuildingPage({ params }) {
+  const b = getBuilding((await params).id);
+  if (!b) notFound();
+  const img = imageFor(b);
+  const people = b.a.map(getArchitect);
+  const styles = movementsFor('b', b.id);
+  const inTracks = tracksFor(b.id);
+  const related = buildings
+    .filter((x) => x.id !== b.id && (x.a.some((id) => b.a.includes(id)) || styles.some((m) => m.b.includes(x.id))))
+    .slice(0, 3);
+  const facts = { Completed: formatYear(b.year), Built: b.span, Location: `${b.city}, ${b.country}`, Type: b.type, Style: b.style, ...b.facts };
+
+  return (
+    <article className="wrap page">
+      <p className="crumbs"><Link href="/buildings">Architecture</Link> / {b.era}</p>
+      <p className="eyebrow">{b.type} · {b.city}, {b.country} · {b.span}</p>
+      <h1>{b.name}</h1>
+      <p className="credit">{b.by}</p>
+
+      <figure className="lead-figure">
+        <Photo src={img?.full} alt={b.name} label={b.name} ratio="16 / 9" eager />
+        {img && (
+          <figcaption className="muted small">
+            Photo via Wikimedia Commons. <a href={img.page} target="_blank" rel="noopener noreferrer">Source and licence on Wikipedia ↗</a>
+          </figcaption>
+        )}
+      </figure>
+
+      <div className="detail">
+        <div className="prose">
+          <p className="summary">{b.summary}</p>
+          {b.sections.map((s) => (
+            <section key={s.h}>
+              <h2>{s.h}</h2>
+              <p>{s.p}</p>
+            </section>
+          ))}
+          <section className="lessons">
+            <h2>What to take from it</h2>
+            <ol>{b.lessons.map((l) => <li key={l}>{l}</li>)}</ol>
+          </section>
+        </div>
+
+        <aside className="side">
+          <dl className="facts">
+            {Object.entries(facts).map(([k, v]) => (
+              <div key={k}><dt>{k}</dt><dd>{v}</dd></div>
+            ))}
+          </dl>
+          {b.official && <a className="btn block" href={b.official} target="_blank" rel="noopener noreferrer">Official site ↗</a>}
+          {styles.length > 0 && (
+            <div className="side-block">
+              <h3>Movements</h3>
+              <p className="tags">{styles.map((m) => <Link key={m.id} href={`/movements#${m.id}`}>{m.name}</Link>)}</p>
+            </div>
+          )}
+          {inTracks.length > 0 && (
+            <div className="side-block">
+              <h3>Part of study tracks</h3>
+              <p className="tags">{inTracks.map((t) => <Link key={t.id} href={`/study#${t.id}`}>{t.name}</Link>)}</p>
+            </div>
+          )}
+          <StudyControls id={`b:${b.id}`} />
+        </aside>
+      </div>
+
+      {people.length > 0 && (
+        <section className="section">
+          <h2>{people.length > 1 ? 'The architects' : 'The architect'}</h2>
+          <div className="grid grid-4">{people.map((a) => <ArchitectCard key={a.id} a={architectCard(a)} />)}</div>
+        </section>
+      )}
+      {related.length > 0 && (
+        <section className="section">
+          <h2>Study next</h2>
+          <div className="grid">{related.map((r) => <BuildingCard key={r.id} b={buildingCard(r)} />)}</div>
+        </section>
+      )}
+    </article>
+  );
+}
