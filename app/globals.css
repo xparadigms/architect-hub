@@ -324,3 +324,10 @@ textarea { width: 100%; resize: vertical; }
 .login .error { color: var(--accent); margin: 0; }
 @media (max-width: 1100px) { .year { grid-template-columns: minmax(0, 1fr); gap: 2rem; } }
 .year .prose p.year-num { font-size: 3.25rem; line-height: 1; }
+.world-map { height: min(70vh, 40rem); min-height: 22rem; margin-top: 2rem; border: 1px solid var(--line); border-radius: var(--radius); z-index: 0; }
+.world-map .leaflet-popup-content { font-family: var(--font-sans), system-ui, sans-serif; font-size: 0.9rem; color: #1a1a1a; }
+.world-map .pin-links { display: flex; gap: 0.9rem; margin-top: 0.4rem; }
+.place-groups { columns: 3 16rem; column-gap: 2.5rem; margin-top: 1.5rem; }
+.place-groups > div { break-inside: avoid; margin-bottom: 1.5rem; }
+.place-groups h3 { font-size: 1.05rem; margin: 0 0 0.3rem; }
+.place-groups li { padding: 0.25rem 0; }

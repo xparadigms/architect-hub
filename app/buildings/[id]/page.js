@@ -5,6 +5,7 @@ import StudyControls from '@/components/StudyControls';
 import Gallery from '@/components/Gallery';
 import ModelViewer from '@/components/ModelViewer';
 import { ArchitectCard, BuildingCard } from '@/components/Cards';
+import { GOOGLE_LIST } from '@/lib/places';
 import { buildings, getBuilding, getArchitect, imageFor, galleryFor, movementsFor, formatYear, buildingCard, architectCard, MODELS } from '@/lib/data';
 
 export const dynamicParams = false;
@@ -101,7 +102,7 @@ export default async function BuildingPage({ params }) {
 
       <section className="map" id="map" aria-label="Location">
         <h2>Where it is</h2>
-        <p className="muted">{b.city}, {b.country}. <a href={mapLink} target="_blank" rel="noopener noreferrer">Open in Google Maps ↗</a></p>
+        <p className="muted">{b.city}, {b.country}. <a href={mapLink} target="_blank" rel="noopener noreferrer">Open in Google Maps ↗</a> to save it to <a href={GOOGLE_LIST} target="_blank" rel="noopener noreferrer">my list ↗</a>, or see <Link href="/map">all buildings on one map</Link>.</p>
         <iframe src={mapSrc} title={`Google Map showing ${b.name}`} loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen />
       </section>
 
