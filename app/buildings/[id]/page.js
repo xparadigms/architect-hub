@@ -5,7 +5,7 @@ import StudyControls from '@/components/StudyControls';
 import Gallery from '@/components/Gallery';
 import ModelViewer from '@/components/ModelViewer';
 import { ArchitectCard, BuildingCard } from '@/components/Cards';
-import { buildings, getBuilding, getArchitect, imageFor, galleryFor, movementsFor, tracksFor, formatYear, buildingCard, architectCard, MODELS } from '@/lib/data';
+import { buildings, getBuilding, getArchitect, imageFor, galleryFor, movementsFor, formatYear, buildingCard, architectCard, MODELS } from '@/lib/data';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => buildings.map((b) => ({ id: b.id }));
@@ -21,10 +21,12 @@ export default async function BuildingPage({ params }) {
   const img = imageFor(b);
   const photos = galleryFor(b);
   const model = MODELS[b.id];
+  const place = b.map || `${b.name}, ${b.city}, ${b.country}`;
+  const mapSrc = `https://www.google.com/maps?q=${encodeURIComponent(place)}&z=16&output=embed`;
+  const mapLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place)}`;
   const earth = `https://earth.google.com/web/search/${encodeURIComponent(`${b.name}, ${b.city}`)}`;
   const people = b.a.map(getArchitect);
   const styles = movementsFor('b', b.id);
-  const inTracks = tracksFor(b.id);
   const related = buildings
     .filter((x) => x.id !== b.id && (x.a.some((id) => b.a.includes(id)) || styles.some((m) => m.b.includes(x.id))))
     .slice(0, 3);
@@ -93,15 +95,15 @@ export default async function BuildingPage({ params }) {
               <p className="tags">{styles.map((m) => <Link key={m.id} href={`/movements#${m.id}`}>{m.name}</Link>)}</p>
             </div>
           )}
-          {inTracks.length > 0 && (
-            <div className="side-block">
-              <h3>Part of study tracks</h3>
-              <p className="tags">{inTracks.map((t) => <Link key={t.id} href={`/study#${t.id}`}>{t.name}</Link>)}</p>
-            </div>
-          )}
           <StudyControls id={`b:${b.id}`} />
         </aside>
       </div>
+
+      <section className="map" id="map" aria-label="Location">
+        <h2>Where it is</h2>
+        <p className="muted">{b.city}, {b.country}. <a href={mapLink} target="_blank" rel="noopener noreferrer">Open in Google Maps ↗</a></p>
+        <iframe src={mapSrc} title={`Google Map showing ${b.name}`} loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen />
+      </section>
 
       {people.length > 0 && (
         <section className="section">

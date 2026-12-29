@@ -10,10 +10,10 @@ export default function Movements() {
       <p className="eyebrow">Movements</p>
       <h1>A timeline of ideas</h1>
       <p className="lede">
-        Styles are best understood as arguments: each one answers the one before. Read down the page, then follow the links to the buildings and people that made each case.
+        Styles are best understood as arguments: each one answers the one before. The newest comes first; read down the page to go back in time, then follow the links to the buildings and people that made each case.
       </p>
       <ol className="timeline">
-        {movements.map((m) => (
+        {[...movements].reverse().map((m) => (
           <li key={m.id} id={m.id}>
             <p className="eyebrow">{m.period}</p>
             <h2>{m.name}</h2>

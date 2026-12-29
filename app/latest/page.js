@@ -1,10 +1,13 @@
 import NewsExplorer from '@/components/News';
 import { newsDate } from '@/lib/format';
 import { getNews } from '@/lib/feeds';
+import Link from 'next/link';
 import { feeds, calendar } from '@/data/extras';
+import { years } from '@/data/years';
+import { getArchitect, getBuilding } from '@/lib/data';
 
 export const revalidate = 900;
-export const metadata = { title: 'Latest architecture news' };
+export const metadata = { title: 'Latest: year-by-year analysis and news' };
 
 export default async function Latest() {
   const news = await getNews();
@@ -13,8 +16,53 @@ export default async function Latest() {
   return (
     <div className="wrap page">
       <p className="eyebrow">Latest developments</p>
-      <h1>What’s being built and argued about</h1>
+      <h1>Architecture year by year, {years[years.length - 1].year}–{years[0].year}</h1>
       <p className="lede">
+        What each year was about: the arguments, the buildings that opened and the prizes, newest first. Live headlines follow below.
+      </p>
+      <p className="year-nav">
+        {years.map((y) => <a key={y.year} href={`#y${y.year}`}>{y.year}</a>)}
+        <a href="#news">Live news</a>
+      </p>
+
+      {years.map((y) => (
+        <section key={y.year} id={`y${y.year}`} className="year">
+          <div className="prose">
+            <p className="year-num">{y.year}</p>
+            <h2>{y.title}</h2>
+            <p className="summary">{y.summary}</p>
+            {y.themes.map((t) => (
+              <div key={t.h}>
+                <h3>{t.h}</h3>
+                <p>{t.p}</p>
+              </div>
+            ))}
+            {y.note && <p className="muted small" style={{ marginTop: '1.5rem' }}>{y.note}</p>}
+          </div>
+          <aside className="year-side">
+            <h3>Buildings of the year</h3>
+            <ul>
+              {y.buildings.map((b) => (
+                <li key={b.name}>
+                  <strong>{b.b && getBuilding(b.b) ? <Link href={`/buildings/${b.b}`}>{b.name}</Link> : b.name}</strong>
+                  <span className="muted">
+                    {b.a && getArchitect(b.a) ? <Link href={`/architects/${b.a}`}>{b.by}</Link> : b.by} · {b.place}
+                  </span>
+                </li>
+              ))}
+            </ul>
+            <h3>Prizes and events</h3>
+            <ul>
+              {Object.entries(y.awards).map(([k, v]) => (
+                <li key={k}><span className="muted small">{k}</span><span>{v}</span></li>
+              ))}
+            </ul>
+          </aside>
+        </section>
+      ))}
+
+      <h2 id="news" style={{ marginTop: '4rem' }}>Live news</h2>
+      <p className="muted">
         Headlines from {feeds.length} architecture publications, merged and sorted by date. Stories that mention an architect or building in this hub are linked back to its page.
       </p>
       <p className="muted small">

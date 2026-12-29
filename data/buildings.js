@@ -2,6 +2,7 @@
 // `wiki` is the English Wikipedia page title used to resolve a photograph.
 // `page` (default: `wiki`) is the article whose photographs fill the gallery; `pageMatch` keeps only
 // photos whose file name or caption contains that text; `commons` adds a Wikimedia Commons category.
+// `map` overrides the Google Maps search text (default: name, city, country).
 // `look` lists things to find in photographs, drawings or on site. `deep: true` marks the long-form analyses.
 
 export const buildings = [
@@ -737,7 +738,7 @@ export const buildings = [
   {
     id: 'gando-primary-school', name: 'Gando Primary School', a: ['francis-kere'], by: 'Diébédo Francis Kéré',
     year: 2001, span: '1999–2001', city: 'Gando', country: 'Burkina Faso', type: 'School', era: 'Contemporary', style: 'Sustainable vernacular',
-    wiki: null, page: 'Diébédo Francis Kéré', pageMatch: 'gando', official: 'https://www.kerearchitecture.com/work/building/gando-primary-school-3',
+    wiki: null, page: 'Diébédo Francis Kéré', pageMatch: 'gando', official: 'https://www.kerearchitecture.com/work/building/gando-primary-school-3', map: 'Gando, Tenkodogo, Burkina Faso',
     facts: { Material: 'Compressed stabilised earth blocks', Roof: 'Raised metal sheet on steel bar trusses', Award: 'Aga Khan Award for Architecture, 2004' },
     summary: 'A village school built by its own community from local clay, kept cool without electricity by a roof that floats above the classrooms.',
     sections: [
@@ -1101,7 +1102,7 @@ export const buildings = [
   {
     id: 'florence-cathedral-dome', name: 'Florence Cathedral Dome', a: [], by: 'Filippo Brunelleschi',
     year: 1436, span: '1420–1436; lantern 1461', city: 'Florence', country: 'Italy', type: 'Religious', era: 'Pre-modern', style: 'Early Renaissance',
-    wiki: 'Florence Cathedral', official: 'https://duomo.firenze.it/en/',
+    wiki: 'Florence Cathedral', official: 'https://duomo.firenze.it/en/', map: 'Cattedrale di Santa Maria del Fiore, Florence',
     facts: { Span: 'About 45 m across the octagon', Structure: 'Double shell of brick, built without centring', Bricks: 'About four million', Height: 'About 114 m with the lantern' },
     summary: 'The brick dome that Brunelleschi raised over Florence’s cathedral without scaffolding from the ground: an engineering problem solved by invention, and the opening act of the Renaissance.',
     sections: [
@@ -1205,7 +1206,7 @@ export const buildings = [
   {
     id: 'crystal-palace', name: 'Crystal Palace', a: [], by: 'Joseph Paxton; engineering and construction by Fox, Henderson and Co.',
     year: 1851, span: '1850–1851; destroyed 1936', city: 'London', country: 'United Kingdom', type: 'Pavilion', era: 'Pre-modern', style: 'Iron and glass',
-    wiki: 'The Crystal Palace', official: null,
+    wiki: 'The Crystal Palace', official: null, map: 'Crystal Palace Park, London',
     facts: { Occasion: 'Great Exhibition of 1851', Size: 'About 564 m long and 124 m wide', Glass: 'About 300,000 panes', Construction: 'Prefabricated; erected in about five months', Fate: 'Moved to Sydenham 1854; burned down 1936' },
     summary: 'A vast exhibition hall of iron and glass, designed by a gardener and assembled from factory-made parts in months. It no longer exists, and it changed architecture anyway.',
     sections: [
@@ -1465,7 +1466,7 @@ export const buildings = [
   {
     id: 'nakagin-capsule-tower', name: 'Nakagin Capsule Tower', a: [], by: 'Kisho Kurokawa',
     year: 1972, span: '1970–1972; demolished 2022', city: 'Tokyo', country: 'Japan', type: 'Housing', era: 'Late Modern', style: 'Metabolism',
-    wiki: 'Nakagin Capsule Tower', official: null,
+    wiki: 'Nakagin Capsule Tower', official: null, map: '8-16-10 Ginza, Chuo City, Tokyo',
     facts: { Capsules: '140, each about 2.5 by 4 m', Structure: 'Two concrete cores with capsules bolted on', Intended: 'Capsule replacement every 25 years', Fate: 'Never renewed; dismantled in 2022' },
     summary: 'Two towers hung with 140 factory-made living capsules, each a room with a round window, designed to be unplugged and replaced. The built manifesto of Metabolism.',
     sections: [
@@ -1491,7 +1492,7 @@ export const buildings = [
   {
     id: 'national-assembly-dhaka', name: 'National Assembly Building, Dhaka', a: ['louis-kahn'], by: 'Louis Kahn; completed by his associates after 1974',
     year: 1982, span: '1962–1982', city: 'Dhaka', country: 'Bangladesh', type: 'Government', era: 'Late Modern', style: 'Late Modernism',
-    wiki: 'Jatiya Sangsad Bhaban', official: null,
+    wiki: 'Jatiya Sangsad Bhaban', official: null, map: 'Jatiya Sangsad Bhaban, Dhaka',
     facts: { Structure: 'In-situ concrete with inlaid bands of white marble', Plan: 'Octagonal chamber ringed by eight blocks', Setting: 'An artificial lake', Award: 'Aga Khan Award for Architecture, 1989' },
     summary: 'A concrete citadel rising from water, its walls cut with huge circles and triangles. Kahn’s largest work, begun for one country and finished as the parliament of another.',
     sections: [

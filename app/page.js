@@ -2,7 +2,8 @@ import Link from 'next/link';
 import Photo from '@/components/Photo';
 import { ArchitectCard, BuildingCard } from '@/components/Cards';
 import { NewsItem } from '@/components/News';
-import { architects, buildings, movements, tracks, getBuilding, getArchitect, imageFor, galleryFor, buildingCard, architectCard, MODELS } from '@/lib/data';
+import { years } from '@/data/years';
+import { architects, buildings, movements, getBuilding, getArchitect, imageFor, galleryFor, buildingCard, architectCard, MODELS } from '@/lib/data';
 import { getNews } from '@/lib/feeds';
 
 export const revalidate = 900;
@@ -35,10 +36,10 @@ export default async function Home() {
           <p className="eyebrow">A study companion for architecture</p>
           <h1>Learn to read buildings. Keep up with what’s being built.</h1>
           <p className="lede">
-            {buildings.length} building analyses, {architects.length} architects and studios, {photoCount} photographs, {Object.keys(MODELS).length} walkable 3D models, {movements.length} movements and a live news feed, organised so you can study in order and track your progress.
+            {buildings.length} building analyses, {architects.length} architects and studios, {photoCount} photographs, {Object.keys(MODELS).length} walkable 3D models, {movements.length} movements and a live news feed, with a year-by-year review of architecture since 2020.
           </p>
           <p className="hero-actions">
-            <Link className="btn primary" href="/study#start">Start with ten buildings</Link>
+            <Link className="btn primary" href="/buildings">Browse the buildings</Link>
             <Link className="btn" href="/latest">See the latest news</Link>
           </p>
         </div>
@@ -106,15 +107,15 @@ export default async function Home() {
         </div>
         <div>
           <div className="section-head">
-            <h2>Study tracks</h2>
-            <Link href="/study">Your progress →</Link>
+            <h2>Year by year</h2>
+            <Link href="/latest">All years →</Link>
           </div>
           <ul className="track-list">
-            {tracks.map((t) => (
-              <li key={t.id}>
-                <Link href={`/study#${t.id}`}>
-                  <strong>{t.name}</strong>
-                  <span className="muted small">{t.b.length} buildings. {t.blurb}</span>
+            {years.map((y) => (
+              <li key={y.year}>
+                <Link href={`/latest#y${y.year}`}>
+                  <strong>{y.year}: {y.title}</strong>
+                  <span className="muted small">{y.summary}</span>
                 </Link>
               </li>
             ))}
