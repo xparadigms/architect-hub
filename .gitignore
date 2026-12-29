@@ -6,3 +6,4 @@ out
 .context
 *.log
 .DS_Store
+public/vendor

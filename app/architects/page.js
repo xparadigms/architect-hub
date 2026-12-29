@@ -1,3 +1,4 @@
+import { Suspense } from 'react';
 import { ArchitectsExplorer } from '@/components/Explorers';
 import { architects, architectCard } from '@/lib/data';
 
@@ -11,7 +12,9 @@ export default function Architects() {
       <p className="lede">
         From Gaudí and Wright to Tadao Ando, Heatherwick Studio and Francis Kéré. Each profile gives the background, the core ideas, key works and a prompt for what to study.
       </p>
-      <ArchitectsExplorer items={architects.map(architectCard)} />
+      <Suspense fallback={null}>
+        <ArchitectsExplorer items={architects.map(architectCard)} />
+      </Suspense>
     </div>
   );
 }

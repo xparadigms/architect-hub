@@ -1,3 +1,4 @@
+import { Suspense } from 'react';
 import { BuildingsExplorer } from '@/components/Explorers';
 import { buildings, buildingCard } from '@/lib/data';
 
@@ -12,7 +13,9 @@ export default function Buildings() {
       <p className="lede">
         {buildings.length} landmark works from the Parthenon to Azabudai Hills. Each analysis covers the context, the idea, how it stands up, what it is like to be there, how it has been judged, and what to take from it.
       </p>
-      <BuildingsExplorer items={items} />
+      <Suspense fallback={null}>
+        <BuildingsExplorer items={items} />
+      </Suspense>
     </div>
   );
 }

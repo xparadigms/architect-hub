@@ -1,5 +1,6 @@
 'use client';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import { useSearchParams } from 'next/navigation';
 import { ArchitectCard, BuildingCard } from './Cards';
 
 function Chips({ label, options, value, onChange }) {
@@ -15,15 +16,26 @@ function Chips({ label, options, value, onChange }) {
   );
 }
 
+// Filters live in the address (?era=Modern&country=Japan…), so Back from a card returns to the same filtered list.
+function useFilterState(defaults) {
+  const sp = useSearchParams();
+  const [state, setState] = useState(() => Object.fromEntries(Object.entries(defaults).map(([k, d]) => [k, sp.get(k) ?? d])));
+  useEffect(() => {
+    const qs = new URLSearchParams(Object.entries(state).filter(([k, v]) => v !== defaults[k])).toString();
+    window.history.replaceState(null, '', qs ? `${window.location.pathname}?${qs}` : window.location.pathname);
+  }, [state]); // eslint-disable-line react-hooks/exhaustive-deps
+  const set = (k) => (v) => setState((s) => ({ ...s, [k]: v }));
+  return [state, set];
+}
+
 const norm = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 
 export function BuildingsExplorer({ items }) {
-  const [q, setQ] = useState('');
-  const [era, setEra] = useState('All');
-  const [type, setType] = useState('All');
-  const [country, setCountry] = useState('All');
-  const [sort, setSort] = useState('featured');
-  const [only3d, setOnly3d] = useState(false);
+  const [f, set] = useFilterState({ q: '', era: 'All', type: 'All', country: 'All', sort: 'featured', model: '' });
+  const { q, era, type, country, sort } = f;
+  const only3d = f.model === '1';
+  const setQ = set('q'), setEra = set('era'), setType = set('type'), setCountry = set('country'), setSort = set('sort');
+  const setOnly3d = (v) => set('model')(v ? '1' : '');
   const eras = ['Ancient', 'Pre-modern', 'Modern', 'Late Modern', 'Contemporary'];
   const types = useMemo(() => [...new Set(items.map((i) => i.type))].sort(), [items]);
   const countries = useMemo(() => {
@@ -85,9 +97,9 @@ export function BuildingsExplorer({ items }) {
 }
 
 export function ArchitectsExplorer({ items }) {
-  const [q, setQ] = useState('');
-  const [kind, setKind] = useState('All');
-  const [tag, setTag] = useState('All');
+  const [f, set] = useFilterState({ q: '', kind: 'All', tag: 'All' });
+  const { q, kind, tag } = f;
+  const setQ = set('q'), setKind = set('kind'), setTag = set('tag');
   const tags = useMemo(() => {
     const counts = {};
     items.forEach((i) => i.tags.forEach((t) => (counts[t] = (counts[t] || 0) + 1)));

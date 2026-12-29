@@ -734,5 +734,749 @@
  "uluru-kata-tjuta-cultural-centre": [
   -25.353,
   131.021
+ ],
+ "church-on-the-water": [
+  43.06374,
+  142.62618
+ ],
+ "modern-art-museum-fort-worth": [
+  32.74929,
+  -97.36307
+ ],
+ "punta-della-dogana": [
+  45.431,
+  12.336
+ ],
+ "bourse-de-commerce": [
+  48.86273,
+  2.34278
+ ],
+ "kingo-houses": [
+  56.03211,
+  12.57844
+ ],
+ "fredensborg-houses": [
+  55.97556,
+  12.39444
+ ],
+ "can-lis": [
+  39.35278,
+  3.20694
+ ],
+ "bagsvaerd-church": [
+  55.76167,
+  12.44444
+ ],
+ "kuwait-national-assembly": [
+  29.37028,
+  47.96417
+ ],
+ "unity-temple": [
+  41.88839,
+  -87.79681
+ ],
+ "robie-house": [
+  41.78983,
+  -87.59592
+ ],
+ "taliesin": [
+  43.14111,
+  -90.07056
+ ],
+ "capitol-complex-chandigarh": [
+  30.75917,
+  76.80472
+ ],
+ "villa-tugendhat": [
+  49.20722,
+  16.61583
+ ],
+ "crown-hall": [
+  41.8332,
+  -87.6272
+ ],
+ "neue-nationalgalerie": [
+  52.50694,
+  13.36778
+ ],
+ "yale-university-art-gallery": [
+  41.30846,
+  -72.93099
+ ],
+ "phillips-exeter-academy-library": [
+  42.97889,
+  -70.94944
+ ],
+ "iim-ahmedabad": [
+  23.0317,
+  72.5361
+ ],
+ "viipuri-library": [
+  60.70905,
+  28.74705
+ ],
+ "saynatsalo-town-hall": [
+  62.14028,
+  25.76917
+ ],
+ "finlandia-hall": [
+  60.17583,
+  24.93306
+ ],
+ "casa-vicens": [
+  41.40358,
+  2.15079
+ ],
+ "casa-batllo": [
+  41.39158,
+  2.16492
+ ],
+ "casa-mila": [
+  41.39528,
+  2.16167
+ ],
+ "park-guell": [
+  41.41361,
+  2.15278
+ ],
+ "pampulha-complex": [
+  -19.85194,
+  -43.97361
+ ],
+ "edificio-copan": [
+  -23.54662,
+  -46.64437
+ ],
+ "cathedral-of-brasilia": [
+  -15.79833,
+  -47.87556
+ ],
+ "torres-de-satelite": [
+  19.49926,
+  -99.23689
+ ],
+ "tokyo-metropolitan-government-building": [
+  35.68972,
+  139.69222
+ ],
+ "national-gallery-east-building": [
+  38.8914,
+  -77.02
+ ],
+ "bank-of-china-tower": [
+  22.27917,
+  114.16139
+ ],
+ "suzhou-museum": [
+  31.3252,
+  120.62353
+ ],
+ "museum-of-islamic-art-doha": [
+  25.29502,
+  51.53927
+ ],
+ "gehry-residence": [
+  34.03517,
+  -118.48476
+ ],
+ "vitra-design-museum": [
+  47.60278,
+  7.61806
+ ],
+ "fondation-louis-vuitton": [
+  48.87667,
+  2.26333
+ ],
+ "vitra-fire-station": [
+  47.60036,
+  7.61468
+ ],
+ "london-aquatics-centre": [
+  51.5402,
+  -0.0106
+ ],
+ "beijing-daxing-airport": [
+  39.50917,
+  116.41056
+ ],
+ "willis-faber-dumas": [
+  52.0556,
+  1.1507
+ ],
+ "sainsbury-centre": [
+  52.6203,
+  1.2347
+ ],
+ "millau-viaduct": [
+  44.07944,
+  3.02222
+ ],
+ "apple-park": [
+  37.3349,
+  -122.009
+ ],
+ "kansai-international-airport": [
+  34.43056,
+  135.23028
+ ],
+ "fondation-beyeler": [
+  47.5881,
+  7.6511
+ ],
+ "tjibaou-cultural-centre": [
+  -22.25628,
+  166.48193
+ ],
+ "the-shard": [
+  51.5045,
+  -0.0865
+ ],
+ "whitney-museum": [
+  40.7396,
+  -74.0089
+ ],
+ "millennium-dome": [
+  51.50278,
+  0.00306
+ ],
+ "barajas-terminal-4": [
+  40.47222,
+  -3.56083
+ ],
+ "senedd": [
+  51.4637,
+  -3.1625
+ ],
+ "leadenhall-building": [
+  51.51379,
+  -0.08228
+ ],
+ "dominus-winery": [
+  38.405,
+  -122.37389
+ ],
+ "allianz-arena": [
+  48.21878,
+  11.62475
+ ],
+ "saint-benedict-chapel": [
+  46.73478,
+  8.93967
+ ],
+ "kunsthaus-bregenz": [
+  47.50472,
+  9.74778
+ ],
+ "kolumba": [
+  50.93842,
+  6.95428
+ ],
+ "glass-pavilion-toledo": [
+  41.6583,
+  -83.5594
+ ],
+ "new-museum": [
+  40.72224,
+  -73.99322
+ ],
+ "grace-farms": [
+  41.19693,
+  -73.51206
+ ],
+ "hiroshige-museum": [
+  36.73913,
+  140.17099
+ ],
+ "asakusa-culture-tourist-information-center": [
+  35.71069,
+  139.7965
+ ],
+ "v-and-a-dundee": [
+  56.45747,
+  -2.96722
+ ],
+ "the-mountain": [
+  55.63525,
+  12.58292
+ ],
+ "8-house": [
+  55.61664,
+  12.57167
+ ],
+ "via-57-west": [
+  40.77139,
+  -73.99306
+ ],
+ "institut-du-monde-arabe": [
+  48.8489,
+  2.3572
+ ],
+ "fondation-cartier": [
+  48.86306,
+  2.33694
+ ],
+ "musee-du-quai-branly": [
+  48.8608,
+  2.2975
+ ],
+ "philharmonie-de-paris": [
+  48.89157,
+  2.39407
+ ],
+ "boa-nova-tea-house": [
+  41.20294,
+  -8.71511
+ ],
+ "portuguese-pavilion-expo-98": [
+  38.76656,
+  -9.0951
+ ],
+ "serralves-museum": [
+  41.1585,
+  -8.6577
+ ],
+ "silver-hut": [
+  34.21383,
+  132.95047
+ ],
+ "national-taichung-theater": [
+  24.16278,
+  120.64056
+ ],
+ "river-and-rowing-museum": [
+  51.5322,
+  -0.8961
+ ],
+ "museum-of-modern-literature": [
+  48.93611,
+  9.25667
+ ],
+ "hepworth-wakefield": [
+  53.676,
+  -1.491
+ ],
+ "james-simon-galerie": [
+  52.52056,
+  13.39778
+ ],
+ "solar-do-unhao": [
+  -12.9826,
+  -38.5206
+ ],
+ "masp": [
+  -23.5611,
+  -46.6558
+ ],
+ "future-university-hakodate": [
+  41.84181,
+  140.767
+ ],
+ "yokosuka-museum-of-art": [
+  35.25941,
+  139.73798
+ ],
+ "palais-de-tokyo": [
+  48.86408,
+  2.29713
+ ],
+ "museum-of-modern-art-gunma": [
+  36.29868,
+  139.07862
+ ],
+ "moca-los-angeles": [
+  34.05333,
+  -118.25083
+ ],
+ "palau-sant-jordi": [
+  41.36339,
+  2.15256
+ ],
+ "art-tower-mito": [
+  36.38028,
+  140.46583
+ ],
+ "qatar-national-convention-centre": [
+  25.32221,
+  51.43771
+ ],
+ "cept-university": [
+  23.0375,
+  72.54972
+ ],
+ "tagore-memorial-hall": [
+  23.0129,
+  72.5711
+ ],
+ "iim-bangalore": [
+  12.89528,
+  77.60139
+ ],
+ "amdavad-ni-gufa": [
+  23.03611,
+  72.54944
+ ],
+ "quinta-monroy": [
+  -20.22972,
+  -70.13611
+ ],
+ "tuwaiq-palace": [
+  24.68846,
+  46.61954
+ ],
+ "paper-church-kobe": [
+  34.64921,
+  135.13989
+ ],
+ "cardboard-cathedral": [
+  -43.53225,
+  172.64286
+ ],
+ "casa-das-historias-paula-rego": [
+  38.69036,
+  -9.42133
+ ],
+ "water-temple": [
+  34.5447,
+  135.0036
+ ],
+ "olympic-cauldron-2012": [
+  51.5387,
+  -0.0166
+ ],
+ "baker-house": [
+  42.35666,
+  -71.09616
+ ],
+ "niteroi-contemporary-art-museum": [
+  -22.90793,
+  -43.12587
+ ],
+ "capuchin-convent-chapel": [
+  19.29,
+  -99.168
+ ],
+ "cuadra-san-cristobal": [
+  19.556,
+  -99.256
+ ],
+ "casa-gilardi": [
+  19.41424,
+  -99.18624
+ ],
+ "kagawa-prefectural-government-office": [
+  34.3401,
+  134.0434
+ ],
+ "guangzhou-opera-house": [
+  23.11777,
+  113.31675
+ ],
+ "m-plus": [
+  22.301,
+  114.15914
+ ],
+ "louvre-lens": [
+  50.43052,
+  2.8063
+ ],
+ "sunnyhills-minami-aoyama": [
+  35.666,
+  139.719
+ ],
+ "lego-house": [
+  55.73067,
+  9.11496
+ ],
+ "national-museum-of-qatar": [
+  25.28789,
+  51.54951
+ ],
+ "galician-centre-of-contemporary-art": [
+  42.8826,
+  -8.5392
+ ],
+ "ibere-camargo-foundation": [
+  -30.0777,
+  -51.2458
+ ],
+ "tower-of-winds": [
+  35.17314,
+  137.08337
+ ],
+ "tods-omotesando": [
+  35.6665,
+  139.7098
+ ],
+ "lycee-schorge": [
+  12.264,
+  -2.34
+ ],
+ "serpentine-pavilion-2017": [
+  51.5047,
+  -0.1752
+ ],
+ "burkina-institute-of-technology": [
+  12.21823,
+  -2.3786
+ ],
+ "startup-lions-campus": [
+  3.18654,
+  35.30314
+ ],
+ "casa-de-vidro": [
+  -23.08427,
+  -47.78742
+ ],
+ "teatro-oficina": [
+  -23.55519,
+  -46.64125
+ ],
+ "pite-house": [
+  -32.50759,
+  -71.44594
+ ],
+ "mestizo-restaurant": [
+  -33.39421,
+  -70.60007
+ ],
+ "house-poem-right-angle": [
+  -35.60704,
+  -71.07968
+ ],
+ "serpentine-pavilion-2014": [
+  51.5046,
+  -0.175
+ ],
+ "vik-winery": [
+  -34.53915,
+  -71.22822
+ ],
+ "teatro-regional-del-biobio": [
+  -36.83301,
+  -73.06458
+ ],
+ "luyeyuan-stone-sculpture-museum": [
+  30.88453,
+  103.86712
+ ],
+ "museum-of-clocks-jianchuan": [
+  30.507,
+  103.613
+ ],
+ "hu-huishan-memorial": [
+  30.5075,
+  103.6125
+ ],
+ "shuijingfang-museum": [
+  30.648,
+  104.09
+ ],
+ "west-village-chengdu": [
+  20.30634,
+  110.15455
+ ],
+ "suzhou-imperial-kiln-brick-museum": [
+  31.404,
+  120.64
+ ],
+ "hotakubo-housing": [
+  32.817,
+  130.75
+ ],
+ "hiroshima-nishi-fire-station": [
+  34.396,
+  132.434
+ ],
+ "pangyo-housing": [
+  37.389,
+  127.087
+ ],
+ "the-circle-zurich-airport": [
+  47.452,
+  8.564
+ ],
+ "latapie-house": [
+  44.833,
+  -0.525
+ ],
+ "nantes-school-of-architecture": [
+  47.2068,
+  -1.556
+ ],
+ "tour-bois-le-pretre": [
+  48.89898,
+  2.32064
+ ],
+ "frac-dunkerque": [
+  51.04806,
+  2.37582
+ ],
+ "grand-parc-bordeaux": [
+  44.859,
+  -0.58
+ ],
+ "bocconi-university": [
+  45.448,
+  9.189
+ ],
+ "medical-school-limerick": [
+  52.678,
+  -8.569
+ ],
+ "utec-lima": [
+  -12.135,
+  -77.022
+ ],
+ "toulouse-school-of-economics": [
+  43.605,
+  1.4351
+ ],
+ "town-house-kingston": [
+  51.4035,
+  -0.3035
+ ],
+ "marshall-building-lse": [
+  51.515,
+  -0.117
+ ],
+ "oita-prefectural-library": [
+  33.23902,
+  131.59054
+ ],
+ "tsukuba-center-building": [
+  36.09188,
+  140.09966
+ ],
+ "sangath": [
+  23.04823,
+  72.52659
+ ],
+ "aranya-low-cost-housing": [
+  22.77,
+  75.89
+ ],
+ "tossols-basil-athletics-track": [
+  42.173,
+  2.476
+ ],
+ "les-cols-pavilions": [
+  42.189,
+  2.502
+ ],
+ "bell-lloc-winery": [
+  41.87,
+  3.12
+ ],
+ "sant-antoni-joan-oliver-library": [
+  41.37841,
+  2.16177
+ ],
+ "la-lira-theatre-space": [
+  42.2,
+  2.191
+ ],
+ "soulages-museum": [
+  44.35221,
+  2.56792
+ ],
+ "siamese-towers": [
+  -33.4985,
+  -70.615
+ ],
+ "st-edwards-university-residence": [
+  30.229,
+  -97.757
+ ],
+ "bicentennial-childrens-park": [
+  -33.413,
+  -70.64
+ ],
+ "villa-verde-housing": [
+  -35.33183,
+  -72.4119
+ ],
+ "uc-innovation-center": [
+  -33.498,
+  -70.617
+ ],
+ "german-pavilion-expo-67": [
+  45.509,
+  -73.53
+ ],
+ "institute-for-lightweight-structures": [
+  48.75,
+  9.105
+ ],
+ "multihalle-mannheim": [
+  49.50461,
+  8.47944
+ ],
+ "hellabrunn-aviary": [
+  48.098,
+  11.555
+ ],
+ "japan-pavilion-expo-2000": [
+  52.321,
+  9.812
+ ],
+ "curtain-wall-house": [
+  35.67686,
+  139.76389
+ ],
+ "centre-pompidou-metz": [
+  49.1082,
+  6.18158
+ ],
+ "tamedia-office-building": [
+  47.372,
+  8.529
+ ],
+ "swatch-headquarters": [
+  47.143,
+  7.259
+ ],
+ "wenzheng-college-library": [
+  31.31112,
+  120.62129
+ ],
+ "ningbo-contemporary-art-museum": [
+  29.879,
+  121.56
+ ],
+ "xiangshan-campus": [
+  30.156,
+  120.08
+ ],
+ "vertical-courtyard-apartments": [
+  30.24896,
+  120.20523
+ ],
+ "tengtou-pavilion": [
+  31.19,
+  121.49
+ ],
+ "fuyang-cultural-complex": [
+  30.048,
+  119.95
+ ],
+ "casa-das-artes-porto": [
+  41.1564,
+  -8.64317
+ ],
+ "pousada-santa-maria-do-bouro": [
+  41.65903,
+  -8.27044
+ ],
+ "house-in-moledo": [
+  41.8492,
+  -8.77266
+ ],
+ "braga-municipal-stadium": [
+  41.5625,
+  -8.42987
+ ],
+ "burgo-tower": [
+  41.162,
+  -8.647
  ]
 }

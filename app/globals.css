@@ -324,9 +324,18 @@ textarea { width: 100%; resize: vertical; }
 .login .error { color: var(--accent); margin: 0; }
 @media (max-width: 1100px) { .year { grid-template-columns: minmax(0, 1fr); gap: 2rem; } }
 .year .prose p.year-num { font-size: 3.25rem; line-height: 1; }
-.world-map { height: min(70vh, 40rem); min-height: 22rem; margin-top: 2rem; border: 1px solid var(--line); border-radius: var(--radius); z-index: 0; }
-.world-map .leaflet-popup-content { font-family: var(--font-sans), system-ui, sans-serif; font-size: 0.9rem; color: #1a1a1a; }
-.world-map .pin-links { display: flex; gap: 0.9rem; margin-top: 0.4rem; }
+.world-map-wrap { margin-top: 2rem; }
+.map-bar { display: flex; flex-wrap: wrap; gap: 0.6rem 1.25rem; align-items: center; margin-bottom: 0.75rem; }
+.world-map { height: min(74vh, 44rem); min-height: 24rem; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.world-map .maplibregl-popup-content { font-family: var(--font-sans), system-ui, sans-serif; font-size: 0.9rem; color: #1a1a1a; padding: 0.8rem 1rem; border-radius: 8px; }
+.world-map .maplibregl-popup-content a { color: #1a1a1a; }
+.world-map .pin-links { display: flex; gap: 0.9rem; margin-top: 0.45rem; }
+/* Tabs */
+.tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.75rem 0 0; border-bottom: 1px solid var(--line); padding-bottom: 1rem; }
+.tab { font: inherit; font-size: 0.92rem; cursor: pointer; background: none; color: var(--ink); border: 1px solid var(--line); border-radius: 999px; padding: 0.4rem 1rem; }
+.tab:hover { border-color: var(--ink); }
+.tab[aria-selected='true'] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.tab-panel { margin-top: 2rem; }
 .place-groups { columns: 3 16rem; column-gap: 2.5rem; margin-top: 1.5rem; }
 .place-groups > div { break-inside: avoid; margin-bottom: 1.5rem; }
 .place-groups h3 { font-size: 1.05rem; margin: 0 0 0.3rem; }

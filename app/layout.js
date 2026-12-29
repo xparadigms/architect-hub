@@ -8,7 +8,7 @@ const serif = Fraunces({ subsets: ['latin'], variable: '--font-serif', display: 
 export const metadata = {
   title: { default: 'Architect Hub — study architecture and follow what’s new', template: '%s — Architect Hub' },
   robots: { index: false, follow: false },
-  description: 'Analyses of landmark buildings, profiles of 30 architects and studios, movements, a year-by-year review since 2020 and a live feed of architecture news.',
+  description: 'Analyses of landmark buildings, profiles of 43 architects and studios, movements, a year-by-year review since 2020 and a live feed of architecture news.',
 };
 
 export default function RootLayout({ children }) {

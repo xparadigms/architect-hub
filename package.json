@@ -8,10 +8,14 @@
     "start": "next start",
     "images": "node scripts/fetch-images.mjs",
     "gallery": "node scripts/fetch-gallery.mjs",
-    "coords": "node scripts/fetch-coords.mjs"
+    "coords": "node scripts/fetch-coords.mjs",
+    "gallery:fill": "node scripts/fill-gallery.mjs",
+    "map:worker": "node -e \"const fs=require('fs');fs.mkdirSync('public/vendor',{recursive:true});fs.copyFileSync('node_modules/maplibre-gl/dist/maplibre-gl-worker.mjs','public/vendor/maplibre-gl-worker.mjs')\"",
+    "prebuild": "npm run map:worker",
+    "predev": "npm run map:worker"
   },
   "dependencies": {
-    "leaflet": "^1.9.4",
+    "maplibre-gl": "^6.23.1",
     "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
