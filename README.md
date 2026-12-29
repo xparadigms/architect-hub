@@ -39,7 +39,7 @@ Add an entry to `data/buildings.js` or `data/architects.js` following the existi
 npm run images                       # lead photo for every entry
 npm run gallery                      # photo galleries for every entry (slow: Wikipedia rate-limits)
 npm run gallery -- b:villa-savoye    # or only the entries you changed
-npm run gallery:fill                 # top up every building that has fewer than 10 photos, from Wikimedia Commons
+npm run gallery:fill                 # top up every building that has fewer than 7 photos, from Wikimedia Commons
 npm run coords                       # map coordinates for buildings not yet located
 ```
 

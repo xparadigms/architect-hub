@@ -326,7 +326,9 @@ textarea { width: 100%; resize: vertical; }
 .year .prose p.year-num { font-size: 3.25rem; line-height: 1; }
 .world-map-wrap { margin-top: 2rem; }
 .map-bar { display: flex; flex-wrap: wrap; gap: 0.6rem 1.25rem; align-items: center; margin-bottom: 0.75rem; }
+.map-hint { flex: 1 1 16rem; min-height: 2.6em; display: flex; align-items: center; }
 .world-map { height: min(74vh, 44rem); min-height: 24rem; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.world-map-wrap.is-active .world-map { border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 35%, transparent); }
 .world-map .maplibregl-popup-content { font-family: var(--font-sans), system-ui, sans-serif; font-size: 0.9rem; color: #1a1a1a; padding: 0.8rem 1rem; border-radius: 8px; }
 .world-map .maplibregl-popup-content a { color: #1a1a1a; }
 .world-map .pin-links { display: flex; gap: 0.9rem; margin-top: 0.45rem; }

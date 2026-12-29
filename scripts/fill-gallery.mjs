@@ -1,4 +1,4 @@
-// Fills photo galleries from Wikimedia Commons: tops up every building with fewer than TARGET photos.
+// Fills photo galleries from Wikimedia Commons: tops up every building with fewer than MINIMUM photos.
 // Written to use as few API requests as possible, because Wikimedia allows anonymous tools only
 // about ten requests a minute (https://www.mediawiki.org/wiki/Wikimedia_APIs/Rate_limits).
 //
@@ -12,13 +12,14 @@
 //      Buildings with no Wikidata item first try a Commons category with the building's name.
 //      `pageMatch` on a building (a regex) restricts every source to matching file names.
 // Only Commons-hosted JPEG/WebP files at least MIN_WIDTH wide are kept. Existing photos stay first.
-// Usage: npm run gallery:fill            (all buildings under TARGET)
+// Usage: npm run gallery:fill            (all buildings under MINIMUM)
 //        npm run gallery:fill -- b:podo-hotel b:jongmyo
 import { readFile, writeFile } from 'node:fs/promises';
 import { buildings } from '../data/buildings.js';
 
 const UA = 'architect-hub-image-resolver/1.0';
-const TARGET = 10;
+const MINIMUM = 7; // buildings with fewer photos than this are topped up
+const TARGET = 10; // sources are tried until a building has this many
 const MAX = 14;
 const MIN_WIDTH = 800;
 const GAP = 6500; // ms between requests
@@ -55,7 +56,7 @@ const plain = (s) => s.replace(/\s*\([^)]*\)/g, '').replace(/\s+[–—]\s+.*$/,
 const claim = (e, p) => e?.claims?.[p]?.[0]?.mainsnak?.datavalue?.value;
 
 const STOP = new Set(['the', 'of', 'and', 'a', 'in', 'de', 'la', 'le', 'du', 'des', 'building', 'house', 'houses', 'museum', 'art', 'arts', 'centre', 'center', 'hall', 'tower', 'towers', 'church', 'chapel', 'library', 'station', 'park', 'new', 'national', 'city', 'hotel', 'palace', 'temple', 'shrine', 'university', 'campus', 'stadium',
-  'pavilion', 'school', 'college', 'housing', 'office', 'cultural', 'complex', 'contemporary', 'modern', 'memorial', 'foundation', 'theatre', 'theater', 'airport', 'international', 'residence', 'apartments', 'headquarters', 'institute', 'public', 'space', 'village', 'transformation', 'dwellings', 'prefectural', 'government', 'metropolitan', 'municipal', 'regional', 'restaurant', 'winery', 'children', 'academy', 'collection', 'gallery', 'concert', 'opera', 'cathedral', 'convent', 'terminal', 'bridge', 'garden', 'gardens', 'square', 'market', 'studio', 'studios', 'centro', 'museo', 'musée', 'casa', 'teatro', 'expo', 'world', 'great', 'grand', 'royal', 'saint', 'santa', 'north', 'south', 'east', 'west', 'water', 'light', 'glass', 'paper', 'stone', 'green', 'white', 'black', 'tokyo', 'london', 'paris', 'seoul', 'china', 'japan', 'korea', 'sydney', 'beijing', 'shanghai']);
+  'pavilion', 'school', 'college', 'housing', 'office', 'cultural', 'complex', 'contemporary', 'modern', 'memorial', 'foundation', 'theatre', 'theater', 'airport', 'international', 'residence', 'apartments', 'headquarters', 'institute', 'public', 'space', 'village', 'transformation', 'dwellings', 'prefectural', 'government', 'metropolitan', 'municipal', 'regional', 'restaurant', 'winery', 'children', 'academy', 'collection', 'gallery', 'concert', 'opera', 'cathedral', 'convent', 'terminal', 'bridge', 'garden', 'gardens', 'square', 'market', 'studio', 'studios', 'centro', 'museo', 'musée', 'casa', 'teatro', 'expo', 'world', 'great', 'grand', 'royal', 'saint', 'santa', 'north', 'south', 'east', 'west', 'water', 'light', 'glass', 'paper', 'stone', 'green', 'white', 'black', 'artists', 'beach', 'café', 'visitor', 'visitors', 'education', 'learning', 'science', 'technology', 'culture', 'tourist', 'information', 'design', 'music', 'media', 'sports', 'olympic', 'central', 'finance', 'financial', 'exchange', 'embassy', 'assembly', 'parliament', 'capitol', 'tokyo', 'london', 'paris', 'seoul', 'china', 'japan', 'korea', 'sydney', 'beijing', 'shanghai']);
 function namesFor(b, e) {
   const names = new Set([b.name, plain(b.name), b.wiki, b.commons, ...(b.name.match(/\(([^)]+)\)/g) || []).map((x) => x.slice(1, -1))].filter(Boolean));
   for (const lang of ['en', 'ko', 'ja', 'zh', 'zh-hans', 'zh-hant', 'fr', 'de', 'it', 'nl', 'pt', 'es', 'fi', 'ru', 'ca', 'da']) {
@@ -63,7 +64,9 @@ function namesFor(b, e) {
     for (const a of e?.aliases?.[lang] || []) names.add(a.value);
   }
   // Long, distinctive words from the English name also count (e.g. "Kyungdong", "Sewoon").
-  for (const w of b.name.split(/[\s’'(),–-]+/)) if (w.length >= 5 && !STOP.has(w.toLowerCase())) names.add(w);
+  // Words that are only the place ("Aberystwyth", "Toledo") do not count.
+  const place = squash(`${b.city} ${b.country}`);
+  for (const w of b.name.split(/[\s’'(),–-]+/)) if (w.length >= 5 && !STOP.has(w.toLowerCase()) && !place.includes(squash(w))) names.add(w);
   return [...names].map(squash).filter((n) => n.length >= 5 || /[\u3040-\u9fff\uac00-\ud7af]/.test(n));
 }
 const matches = (title, names) => { const t = squash(title); return names.some((n) => t.includes(n)); };
@@ -118,7 +121,7 @@ const SUB_FIRST = /exterior|interior|architecture|building|fa[cç]ade|view|roof|
 
 const gallery = JSON.parse(await readFile(FILE, 'utf8'));
 const only = process.argv.slice(2);
-const todo = buildings.filter((b) => (only.length ? only.includes(`b:${b.id}`) : (gallery[`b:${b.id}`] || []).length < TARGET));
+const todo = buildings.filter((b) => (only.length ? only.includes(`b:${b.id}`) : (gallery[`b:${b.id}`] || []).length < MINIMUM));
 console.log(`${todo.length} buildings to top up`);
 
 // 1. Batched lookups: article -> Wikidata id -> item.
@@ -184,10 +187,13 @@ for (const b of todo) {
     return n;
   };
   if (cat) notes.push(`category ${await fromCategory(cat)}`);
-  else if (!e) {
-    // No article: try a Commons category named after the building.
-    const n = await fromCategory(plain(b.name));
-    if (n) notes.push(`category by name ${n}`);
+  else if (!e && /\S\s+\S/.test(plain(b.name)) && plain(b.name).length >= 10) {
+    // No article: try a Commons category named after the building, and accept it only when
+    // at least half of its photos mention the building's city or architect.
+    const { photos } = await category(plain(b.name));
+    const inPlace = photos.filter((p) => places.some((x) => (CTX.get(p) || '').includes(x)));
+    if (photos.length && inPlace.length >= photos.length / 2) add(photos, fits);
+    if (photos.length) notes.push(`category by name ${inPlace.length}/${photos.length}`);
   }
   if (e && have.length < TARGET) {
     const p18 = (e.claims?.P18 || []).map((c) => c.mainsnak?.datavalue?.value).filter(Boolean).map((f) => `File:${f}`);

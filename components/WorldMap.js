@@ -4,6 +4,8 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 
 // All buildings on one vector map (MapLibre GL + OpenFreeMap tiles): smooth zooming, English labels,
 // pins that cluster when zoomed out. MapLibre is loaded in the browser only.
+// The map never traps page scrolling: with a mouse, the wheel zooms only after the map has been
+// clicked and until the pointer leaves it; on touch screens one finger scrolls the page and two move the map.
 const STYLE = { light: 'https://tiles.openfreemap.org/styles/positron', dark: 'https://tiles.openfreemap.org/styles/dark' };
 const EN = ['coalesce', ['get', 'name_en'], ['get', 'name:en'], ['get', 'name:latin'], ['get', 'name']];
 const ACCENT = '#b4472a';
@@ -19,6 +21,9 @@ export default function WorldMap({ places }) {
   const mapRef = useRef(null);
   const [country, setCountry] = useState('All');
   const [failed, setFailed] = useState(false);
+  // idle | active | touch. Shown on the wrapper: MapLibre adds its own classes to the map element,
+  // so React must never rewrite that element's className.
+  const [mode, setMode] = useState('idle');
   const countries = useMemo(() => {
     const n = {};
     for (const p of places) n[p.country] = (n[p.country] || 0) + 1;
@@ -34,16 +39,27 @@ export default function WorldMap({ places }) {
       maplibregl.setWorkerUrl('/vendor/maplibre-gl-worker.mjs');
       if (gone || !el.current) return;
       const dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const touch = window.matchMedia('(pointer: coarse)').matches;
       try {
         map = new maplibregl.Map({
           container: el.current, style: dark ? STYLE.dark : STYLE.light, center: [20, 25], zoom: 1.3, minZoom: 1, maxZoom: 18,
-          attributionControl: { compact: true }, renderWorldCopies: true,
+          attributionControl: { compact: true }, renderWorldCopies: true, cooperativeGestures: touch,
         });
       } catch (err) { console.error('map failed', err); setFailed(true); return; }
       mapRef.current = map;
       map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-left');
       map.addControl(new maplibregl.FullscreenControl(), 'top-left');
-      map.scrollZoom.setWheelZoomRate(1 / 300);
+      if (touch) setMode('touch');
+      else {
+        const wheel = (on) => {
+          if (on) { map.scrollZoom.enable(); map.scrollZoom.setWheelZoomRate(1 / 300); } else map.scrollZoom.disable();
+          setMode(on ? 'active' : 'idle');
+        };
+        wheel(false);
+        map.on('mousedown', () => wheel(true));
+        map.getContainer().addEventListener('mouseleave', () => { if (!document.fullscreenElement) wheel(false); });
+        map.getContainer().addEventListener('fullscreenchange', () => wheel(!!document.fullscreenElement));
+      }
 
       map.on('load', () => {
         // English place names wherever the data has them.
@@ -110,7 +126,7 @@ export default function WorldMap({ places }) {
   };
 
   return (
-    <div className="world-map-wrap">
+    <div className={`world-map-wrap${mode === 'active' ? ' is-active' : ''}`}>
       <div className="map-bar">
         <label className="sort">
           Go to
@@ -119,7 +135,11 @@ export default function WorldMap({ places }) {
             {countries.map(([c, n]) => <option key={c} value={c}>{c} ({n})</option>)}
           </select>
         </label>
-        <span className="muted small">Scroll or pinch to zoom. Select a number to open a group, a pin to open a building.</span>
+        <span className="muted small map-hint" aria-live="polite">
+          {mode === 'touch' ? 'Use two fingers to move and zoom the map.'
+            : mode === 'active' ? 'Scroll to zoom, drag to move. Move the pointer away to scroll the page.'
+              : 'Click the map to zoom with the scroll wheel. Select a pin to open a building.'}
+        </span>
       </div>
       <div ref={el} className="world-map" role="application" aria-label="Map of all buildings in the hub" />
       {failed && <p className="empty">The map could not start in this browser (it needs WebGL). The list below has every building with a Google Maps link.</p>}
