@@ -5,6 +5,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { buildings } from '../data/buildings.js';
 import { architects } from '../data/architects.js';
+import { unwanted } from './photo-rules.mjs';
 
 const UA = 'architect-hub-image-resolver/1.0';
 const MAX = { b: 14, a: 10 };
@@ -30,7 +31,7 @@ const strip = (html = '') => html.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&'
 
 // 1. Collect candidate files per entry.
 const entries = [
-  ...buildings.map((b) => ({ key: `b:${b.id}`, kind: 'b', page: b.page || b.wiki, match: b.pageMatch, commons: b.commons })),
+  ...buildings.map((b) => ({ key: `b:${b.id}`, kind: 'b', page: b.page || b.wiki, match: b.pageMatch, commons: b.commons, b })),
   ...architects.map((a) => ({ key: `a:${a.id}`, kind: 'a', page: a.page || a.wiki, match: a.pageMatch, commons: a.commons })),
 ];
 const only = process.argv.slice(2);
@@ -88,6 +89,7 @@ for (const e of todo) {
   out[e.key] = wanted[e.key]
     .map(({ file, caption }) => ({ ...info[file], caption, title: file.replace(/^File:/, '').replace(/\.\w+$/, '').replace(/_/g, ' ') }))
     .filter((x) => x.thumb && x.full && x.thumb.includes('/wikipedia/commons/') && x.ow >= MIN_WIDTH)
+    .filter((x) => !e.b || !unwanted(x.title, e.b))
     .map(({ ow, ...x }) => x)
     .slice(0, MAX[e.kind]);
 }

@@ -4534,7 +4534,7 @@ export const buildings = [
   {
     id: 'boyd-education-centre', name: 'Arthur and Yvonne Boyd Education Centre', a: [], by: 'Glenn Murcutt, Wendy Lewin and Reg Lark',
     year: 1999, span: '1996–1999', city: 'Riversdale, near Nowra', country: 'Australia', type: 'School', era: 'Late Modern', style: 'Australian regional modernism',
-    wiki: 'Bundanon', official: 'https://www.bundanon.com.au/',
+    wiki: 'Bundanon', official: 'https://www.bundanon.com.au/', pageMatch: 'boyd|education|riversdale|murcutt',
     facts: { Client: 'Bundanon Trust', Setting: 'Above the Shoalhaven River, New South Wales', Use: 'Residential arts education for 32 students', Materials: 'Concrete, recycled hardwood, plywood and corrugated steel', Award: 'Sulman Medal, 1999' },
     summary: 'A hall and a long dormitory wing set on a hillside above the Shoalhaven River, where school groups stay to study art and landscape. It is the largest public work associated with Glenn Murcutt and a compact lesson in building for climate and view.',
     sections: [

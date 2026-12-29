@@ -6,17 +6,23 @@
 //   2. Per building, one request each, stopping as soon as there are enough photos:
 //      a. files in the building's Commons category and up to three relevant subcategories (trusted);
 //      b. files tagged on Commons as depicting the building (trusted);
-//      c. Commons search by the building's names, then files whose name starts with them,
+//      c. photos shown in the building's Wikipedia articles (English, the local language, others);
+//      d. Commons search by the building's names, then files whose name starts with them,
 //         kept only when the file name contains one of the names;
-//      d. geotagged photos within 500 m, with the same file-name check.
-//      Buildings with no Wikidata item first try a Commons category with the building's name.
+//      e. geotagged photos within 500 m, with the same file-name check.
+//      Buildings with no English article are first looked up on Wikidata by name (checked by distance),
+//      then tried as a Commons category with the building's name.
 //      `pageMatch` on a building (a regex) restricts every source to matching file names.
 // Only Commons-hosted JPEG/WebP files at least MIN_WIDTH wide are kept. Existing photos stay first.
+// Files excluded by scripts/photo-rules.mjs (artworks, events, data/photo-skip.json) are never added,
+// and are removed from existing galleries at the start of every run.
 // Usage: npm run gallery:fill            (all buildings under MINIMUM)
 //        npm run gallery:fill -- b:podo-hotel b:jongmyo
+//        npm run gallery:fill -- --second    (repeat run: skips the file-name prefix and nearby lookups)
 //        npm run gallery:fill -- --patient   (keeps retrying the Commons search when it is overloaded; slower)
 import { readFile, writeFile } from 'node:fs/promises';
 import { buildings } from '../data/buildings.js';
+import { unwanted } from './photo-rules.mjs';
 
 const UA = 'architect-hub-image-resolver/1.0';
 const MINIMUM = 7; // buildings with fewer photos than this are topped up
@@ -56,6 +62,13 @@ const strip = (html = '') => html.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&'
 const squash = (s) => s.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
 const plain = (s) => s.replace(/\s*\([^)]*\)/g, '').replace(/\s+[–—]\s+.*$/, '').trim();
 const claim = (e, p) => e?.claims?.[p]?.[0]?.mainsnak?.datavalue?.value;
+const km = ([a, b], [c, d]) => {
+  const r = Math.PI / 180, x = (d - b) * r * Math.cos(((a + c) / 2) * r), y = (c - a) * r;
+  return Math.sqrt(x * x + y * y) * 6371;
+};
+const LANGS = 'en|ko|ja|zh|zh-hans|zh-hant|fr|de|it|nl|pt|es|fi|ru|ca|da';
+const SITES = 'commonswiki|enwiki|kowiki|jawiki|zhwiki|dewiki|frwiki|eswiki|ptwiki|itwiki|dawiki|fiwiki|nlwiki|cawiki';
+const LOCAL = { 'South Korea': 'ko', Japan: 'ja', China: 'zh', Taiwan: 'zh', France: 'fr', Germany: 'de', Switzerland: 'de', Austria: 'de', Spain: 'es', Chile: 'es', Mexico: 'es', Peru: 'es', Portugal: 'pt', Brazil: 'pt', Italy: 'it', Denmark: 'da', Finland: 'fi', Netherlands: 'nl' };
 
 const STOP = new Set(['the', 'of', 'and', 'a', 'in', 'de', 'la', 'le', 'du', 'des', 'building', 'house', 'houses', 'museum', 'art', 'arts', 'centre', 'center', 'hall', 'tower', 'towers', 'church', 'chapel', 'library', 'station', 'park', 'new', 'national', 'city', 'hotel', 'palace', 'temple', 'shrine', 'university', 'campus', 'stadium',
   'pavilion', 'school', 'college', 'housing', 'office', 'cultural', 'complex', 'contemporary', 'modern', 'memorial', 'foundation', 'theatre', 'theater', 'airport', 'international', 'residence', 'apartments', 'headquarters', 'institute', 'public', 'space', 'village', 'transformation', 'dwellings', 'prefectural', 'government', 'metropolitan', 'municipal', 'regional', 'restaurant', 'winery', 'children', 'academy', 'collection', 'gallery', 'concert', 'opera', 'cathedral', 'convent', 'terminal', 'bridge', 'garden', 'gardens', 'square', 'market', 'studio', 'studios', 'centro', 'museo', 'musée', 'casa', 'teatro', 'expo', 'world', 'great', 'grand', 'royal', 'saint', 'santa', 'north', 'south', 'east', 'west', 'water', 'light', 'glass', 'paper', 'stone', 'green', 'white', 'black', 'artists', 'beach', 'café', 'visitor', 'visitors', 'education', 'learning', 'science', 'technology', 'culture', 'tourist', 'information', 'design', 'music', 'media', 'sports', 'olympic', 'central', 'finance', 'financial', 'exchange', 'embassy', 'assembly', 'parliament', 'capitol', 'tokyo', 'london', 'paris', 'seoul', 'china', 'japan', 'korea', 'sydney', 'beijing', 'shanghai']);
@@ -90,7 +103,7 @@ const pages = (j) => (j?.query?.pages || []).sort((x, y) => (x.index || 0) - (y.
 // Each helper is one request with the image details attached.
 // Commons full-text search is often overloaded and answers "too busy"; it then returns null.
 // After three refusals in a row it is skipped, and tried again only every tenth time.
-// With --patient every search is instead retried up to five times, 20 seconds apart.
+// With --patient every search is instead tried twice, 20 seconds apart.
 let busy = 0, skipped = 0;
 async function search(q) {
   if (!PATIENT && busy >= 3 && ++skipped % 10) return null;
@@ -98,7 +111,7 @@ async function search(q) {
     const j = await api('commons.wikimedia.org', { action: 'query', generator: 'search', gsrsearch: q, gsrnamespace: '6', gsrlimit: '50', ...II });
     busy = j?.error ? busy + 1 : 0;
     if (!j?.error) return pages(j).map(photoOf).filter(Boolean);
-    if (!PATIENT || attempt >= 4) return null;
+    if (!PATIENT || attempt >= 1) return null;
     await sleep(20000);
   }
 }
@@ -118,6 +131,30 @@ async function byTitles(titles) {
   const j = await api('commons.wikimedia.org', { action: 'query', titles: titles.slice(0, 50).join('|'), ...II });
   return (j?.query?.pages || []).map(photoOf).filter(Boolean);
 }
+// Photos shown in a Wikipedia article (two requests: the article's media list, then the file details).
+async function articlePhotos(lang, title) {
+  const j = await get(`https://${lang}.wikipedia.org/api/rest_v1/page/media-list/${encodeURIComponent(title.replace(/ /g, '_'))}`);
+  return byTitles((j?.items || []).filter((it) => it.type === 'image' && it.showInGallery !== false).map((it) => it.title).filter((t) => !SKIP.test(t)));
+}
+// A building with no English article may still have a Wikidata item (and articles in other languages).
+// It is looked up by name and accepted only when its coordinates are within 10 km of ours.
+async function findItem(b) {
+  const here = coords[b.id];
+  if (!here) return null;
+  const tried = new Set();
+  for (const term of [plain(b.name), ...(b.name.match(/\(([^)]+)\)/g) || []).map((x) => x.slice(1, -1))].slice(0, 2)) {
+    const s = await api('www.wikidata.org', { action: 'wbsearchentities', search: term, language: 'en', type: 'item', limit: '6' });
+    const found = (s?.search || []).map((x) => x.id).filter((id) => !tried.has(id));
+    found.forEach((id) => tried.add(id));
+    if (!found.length) continue;
+    const j = await api('www.wikidata.org', { action: 'wbgetentities', ids: found.join('|'), props: 'claims|labels|aliases|sitelinks', languages: LANGS, sitefilter: SITES });
+    for (const id of found) {
+      const c = claim(j?.entities?.[id], 'P625');
+      if (c && km([c.latitude, c.longitude], here) < 10) return j.entities[id];
+    }
+  }
+  return null;
+}
 async function nearby([lat, lng]) {
   const j = await api('commons.wikimedia.org', { action: 'query', generator: 'geosearch', ggscoord: `${lat}|${lng}`, ggsradius: '500', ggsnamespace: '6', ggslimit: '100', ...II });
   return (j?.query?.pages || []).map(photoOf).filter(Boolean);
@@ -127,6 +164,17 @@ const SUB_SKIP = /collection|painting|sculpture|artwork|works (in|of|by|at)|art 
 const SUB_FIRST = /exterior|interior|architecture|building|fa[cç]ade|view|roof|night|aerial|courtyard|dome|atrium|lobby|hall|stair|garden|tower/i;
 
 const gallery = JSON.parse(await readFile(FILE, 'utf8'));
+// First drop anything the rules in photo-rules.mjs now exclude (artworks, events, reviewed mismatches).
+let pruned = 0;
+for (const b of buildings) {
+  const key = `b:${b.id}`, list = gallery[key];
+  if (!list) continue;
+  const kept = list.filter((p) => !unwanted(p.title, b));
+  pruned += list.length - kept.length;
+  if (kept.length) gallery[key] = kept; else delete gallery[key];
+}
+if (pruned) { await writeFile(FILE, JSON.stringify(gallery, null, 1) + '\n'); console.log(`${pruned} photos removed by the photo rules`); }
+const SECOND = process.argv.includes('--second'); // a repeat run: skip the two sources least likely to change
 const only = process.argv.slice(2).filter((a) => a.startsWith('b:'));
 const todo = buildings.filter((b) => (only.length ? only.includes(`b:${b.id}`) : (gallery[`b:${b.id}`] || []).length < MINIMUM));
 console.log(`${todo.length} buildings to top up`);
@@ -147,7 +195,7 @@ for (let i = 0; i < withWiki.length; i += 50) {
 }
 const ids = [...new Set(Object.values(qid))];
 for (let i = 0; i < ids.length; i += 40) {
-  const j = await api('www.wikidata.org', { action: 'wbgetentities', ids: ids.slice(i, i + 40).join('|'), props: 'claims|labels|aliases|sitelinks', languages: 'en|ko|ja|zh|zh-hans|zh-hant|fr|de|it|nl|pt|es|fi|ru|ca|da', sitefilter: 'commonswiki' });
+  const j = await api('www.wikidata.org', { action: 'wbgetentities', ids: ids.slice(i, i + 40).join('|'), props: 'claims|labels|aliases|sitelinks', languages: LANGS, sitefilter: SITES });
   Object.assign(item, j?.entities || {});
 }
 console.log(`${Object.keys(qid).length} Wikidata items found (${calls} requests so far)`);
@@ -161,11 +209,13 @@ for (const b of todo) {
   const add = (photos, filter) => {
     for (const p of photos) {
       if (have.length >= MAX) break;
-      if (seen.has(squash(p.title)) || (filter && !filter(p))) continue;
+      if (seen.has(squash(p.title)) || unwanted(p.title, b) || (filter && !filter(p))) continue;
       seen.add(squash(p.title)); have.push(p);
     }
   };
-  const e = item[qid[b.id]];
+  const notes = [];
+  let e = item[qid[b.id]];
+  if (!e && (e = await findItem(b))) notes.push(`item ${e.id} by name`);
   const names = namesFor(b, e);
   // Loose sources must name the building in the file name and mention its city or architect somewhere
   // (title, description or categories), so that "Tower of Winds" does not pull in the one in Athens.
@@ -174,8 +224,7 @@ for (const b of todo) {
   const named = (p) => matches(p.title, names) && (matches(p.title, native) || places.some((x) => (CTX.get(p) || '').includes(x)));
   const nearName = (p) => matches(p.title, names);
   const site = e?.sitelinks?.commonswiki?.title;
-  let cat = b.commons || (site?.startsWith('Category:') ? site.slice(9) : null) || claim(e, 'P373');
-  const notes = [];
+  const cat = b.commons || (site?.startsWith('Category:') ? site.slice(9) : null) || claim(e, 'P373');
 
   const match = b.pageMatch ? new RegExp(b.pageMatch, 'i') : null;
   const fits = (p) => !match || match.test(`File:${p.title}`);
@@ -208,11 +257,21 @@ for (const b of todo) {
     add(got, fits); notes.push(`depicts ${got.length}`);
   }
   if (have.length < TARGET) {
+    // Photos used in the building's own articles: English first, then the local language, then others.
+    const links = e?.sitelinks || {};
+    const title = (l) => links[`${l}wiki`]?.title || (l === 'en' ? b.wiki : null);
+    for (const l of [...new Set(['en', LOCAL[b.country], 'ja', 'ko', 'zh', 'de', 'fr', 'es', 'pt', 'it', 'da', 'nl', 'ca'].filter(Boolean))].filter(title).slice(0, 3)) {
+      if (have.length >= TARGET) break;
+      const got = await articlePhotos(l, title(l));
+      add(got, fits); notes.push(`${l} article ${got.length}`);
+    }
+  }
+  if (have.length < TARGET) {
     const local = { France: 'fr', Germany: 'de', Spain: 'es', Portugal: 'pt', Brazil: 'pt', Italy: 'it', Chile: 'es', Mexico: 'es', Denmark: 'da', Finland: 'fi' }[b.country];
     const terms = [...new Set([plain(b.name), e?.labels?.ko?.value, e?.labels?.ja?.value, e?.labels?.zh?.value, e?.labels?.[local]?.value].filter(Boolean))];
     const got = await search(terms.map((t) => `"${t.replace(/"/g, '')}"`).join(' OR '));
     const before = have.length; add(got || [], (p) => named(p) && fits(p)); notes.push(got ? `name ${have.length - before}/${got.length}` : 'search busy');
-    if (have.length < 7) {
+    if (have.length < 7 && !SECOND) {
       for (const t of terms.filter((t, i) => i === 0 || /[\u3040-\u9fff\uac00-\ud7af]/.test(t)).slice(0, 2)) {
         if (have.length >= 7) break;
         const more = await prefixed(t);
@@ -220,7 +279,7 @@ for (const b of todo) {
       }
     }
   }
-  if (have.length < 7 && coords[b.id]) {
+  if (have.length < 7 && coords[b.id] && !SECOND) {
     const got = await nearby(coords[b.id]);
     const before = have.length; add(got, (p) => nearName(p) && fits(p)); notes.push(`nearby ${have.length - before}/${got.length}`);
   }

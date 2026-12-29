@@ -26,6 +26,7 @@ npm run build && npm start
 | `proxy.js`, `lib/auth.js`, `app/login` | Shared-password gate. Set `SITE_PASSWORD` in the environment (Vercel project settings, `.env.local` for development). Without it nobody can get in. |
 | `data/images.json` | Generated. Photo URLs resolved from Wikipedia; do not edit by hand. |
 | `data/gallery.json` | Generated. Several photographs per entry with captions, credits and licences. |
+| `data/photo-skip.json`, `scripts/photo-rules.mjs` | Which Commons files are not photographs of the building: a per-building regex of file names to leave out, plus general rules for artworks and event photos. Both gallery scripts apply them. |
 | `models/` | Walkable 3D study models (three.js). `kit.js` is the modelling kit, `engine.js` the viewer, one file per building. |
 | `lib/feeds.js` | Fetches and parses the RSS/Atom feeds, and tags stories that mention someone in the hub. |
 | `lib/study.js` | Study progress, saved items and notes, kept in the browser's `localStorage`. |
