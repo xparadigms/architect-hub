@@ -2,6 +2,7 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
+import Paras from '@/components/Paras';
 
 // One award at a time. The open tab is kept in the address (?award=) so Back returns to it.
 export default function AwardTabs({ awards, most }) {
@@ -28,7 +29,7 @@ export default function AwardTabs({ awards, most }) {
           <>
             <h2>{aw.name}</h2>
             <p className="muted small">Since {aw.since} · {aw.by} · <a href={aw.url} target="_blank" rel="noopener noreferrer">Official site ↗</a></p>
-            <p style={{ maxWidth: '46rem' }}>{aw.about}</p>
+            <Paras style={{ maxWidth: '46rem' }} text={aw.about} />
             <table className="works">
               <thead><tr><th>Year</th><th>Recipient</th><th>{aw.col || ''}</th></tr></thead>
               <tbody>

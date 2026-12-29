@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Photo from '@/components/Photo';
 import { movements, getBuilding, getArchitect, imageFor } from '@/lib/data';
+import Paras from '@/components/Paras';
 
 export const metadata = { title: 'Movements and styles' };
 
@@ -17,7 +18,7 @@ export default function Movements() {
           <li key={m.id} id={m.id}>
             <p className="eyebrow">{m.period}</p>
             <h2>{m.name}</h2>
-            <p>{m.summary}</p>
+            <Paras text={m.summary} />
             <ul className="traits">{m.traits.map((t) => <li key={t}>{t}</li>)}</ul>
             {m.note && <p className="muted small">{m.note}</p>}
             <div className="tiles">

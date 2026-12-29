@@ -7,6 +7,7 @@ import ModelViewer from '@/components/ModelViewer';
 import { ArchitectCard, BuildingCard } from '@/components/Cards';
 import { GOOGLE_LIST } from '@/lib/places';
 import { buildings, getBuilding, getArchitect, imageFor, galleryFor, movementsFor, formatYear, buildingCard, architectCard, MODELS } from '@/lib/data';
+import Paras from '@/components/Paras';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => buildings.map((b) => ({ id: b.id }));
@@ -61,12 +62,12 @@ export default async function BuildingPage({ params }) {
 
       <div className="detail">
         <div className="prose">
-          <p className="summary">{b.summary}</p>
+          <Paras className="summary" text={b.summary} />
           <p className="muted small">{b.sections.length + (b.look ? 2 : 1)} sections · about {Math.max(1, Math.round(words / 220))} min read</p>
           {b.sections.map((s) => (
             <section key={s.h}>
               <h2>{s.h}</h2>
-              <p>{s.p}</p>
+              <Paras text={s.p} />
             </section>
           ))}
           {b.look?.length > 0 && (

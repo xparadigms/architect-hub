@@ -14,6 +14,7 @@
 // Only Commons-hosted JPEG/WebP files at least MIN_WIDTH wide are kept. Existing photos stay first.
 // Usage: npm run gallery:fill            (all buildings under MINIMUM)
 //        npm run gallery:fill -- b:podo-hotel b:jongmyo
+//        npm run gallery:fill -- --patient   (keeps retrying the Commons search when it is overloaded; slower)
 import { readFile, writeFile } from 'node:fs/promises';
 import { buildings } from '../data/buildings.js';
 
@@ -23,6 +24,7 @@ const TARGET = 10; // sources are tried until a building has this many
 const MAX = 14;
 const MIN_WIDTH = 800;
 const GAP = 6500; // ms between requests
+const PATIENT = process.argv.includes('--patient');
 const SKIP = /logo|icon|\bbus\b|minibus|navette|tram\b|\bmap\b|_map|map_|plan\b|floor.?plan|diagram|drawing|flag|signature|coat.of.arms|stamp|locator|medal|banknote|portrait|\.svg|\.gif|\.pdf|\.djvu|\.webm|\.ogv|\.tif/i;
 const FILE = new URL('../data/gallery.json', import.meta.url);
 const coords = JSON.parse(await readFile(new URL('../data/coords.json', import.meta.url), 'utf8').catch(() => '{}'));
@@ -88,12 +90,17 @@ const pages = (j) => (j?.query?.pages || []).sort((x, y) => (x.index || 0) - (y.
 // Each helper is one request with the image details attached.
 // Commons full-text search is often overloaded and answers "too busy"; it then returns null.
 // After three refusals in a row it is skipped, and tried again only every tenth time.
+// With --patient every search is instead retried up to five times, 20 seconds apart.
 let busy = 0, skipped = 0;
 async function search(q) {
-  if (busy >= 3 && ++skipped % 10) return null;
-  const j = await api('commons.wikimedia.org', { action: 'query', generator: 'search', gsrsearch: q, gsrnamespace: '6', gsrlimit: '50', ...II });
-  busy = j?.error ? busy + 1 : 0;
-  return j?.error ? null : pages(j).map(photoOf).filter(Boolean);
+  if (!PATIENT && busy >= 3 && ++skipped % 10) return null;
+  for (let attempt = 0; ; attempt++) {
+    const j = await api('commons.wikimedia.org', { action: 'query', generator: 'search', gsrsearch: q, gsrnamespace: '6', gsrlimit: '50', ...II });
+    busy = j?.error ? busy + 1 : 0;
+    if (!j?.error) return pages(j).map(photoOf).filter(Boolean);
+    if (!PATIENT || attempt >= 4) return null;
+    await sleep(20000);
+  }
 }
 // Files directly in a category, plus the names of its subcategories. This listing is always available.
 async function category(cat) {
@@ -120,7 +127,7 @@ const SUB_SKIP = /collection|painting|sculpture|artwork|works (in|of|by|at)|art 
 const SUB_FIRST = /exterior|interior|architecture|building|fa[cç]ade|view|roof|night|aerial|courtyard|dome|atrium|lobby|hall|stair|garden|tower/i;
 
 const gallery = JSON.parse(await readFile(FILE, 'utf8'));
-const only = process.argv.slice(2);
+const only = process.argv.slice(2).filter((a) => a.startsWith('b:'));
 const todo = buildings.filter((b) => (only.length ? only.includes(`b:${b.id}`) : (gallery[`b:${b.id}`] || []).length < MINIMUM));
 console.log(`${todo.length} buildings to top up`);
 

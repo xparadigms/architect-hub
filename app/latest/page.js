@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { feeds, calendar } from '@/data/extras';
 import { years } from '@/data/years';
 import { getArchitect, getBuilding } from '@/lib/data';
+import Paras from '@/components/Paras';
 
 export const revalidate = 900;
 export const metadata = { title: 'Latest: year-by-year analysis and news' };
@@ -30,11 +31,11 @@ export default async function Latest() {
           <div className="prose">
             <p className="year-num">{y.year}</p>
             <h2>{y.title}</h2>
-            <p className="summary">{y.summary}</p>
+            <Paras className="summary" text={y.summary} />
             {y.themes.map((t) => (
               <div key={t.h}>
                 <h3>{t.h}</h3>
-                <p>{t.p}</p>
+                <Paras text={t.p} />
               </div>
             ))}
             {y.note && <p className="muted small" style={{ marginTop: '1.5rem' }}>{y.note}</p>}

@@ -7,6 +7,7 @@ import { BuildingCard } from '@/components/Cards';
 import { NewsItem } from '@/components/News';
 import { architects, getArchitect, imageFor, galleryFor, buildingsBy, movementsFor, buildingCard } from '@/lib/data';
 import { getNews } from '@/lib/feeds';
+import Paras from '@/components/Paras';
 
 export const revalidate = 900;
 export const dynamicParams = false;
@@ -52,7 +53,7 @@ export default async function ArchitectPage({ params }) {
         <div className="prose">
           <section>
             <h2>Background</h2>
-            <p>{a.bio}</p>
+            <Paras text={a.bio} />
           </section>
           <section>
             <h2>Core ideas</h2>
@@ -77,7 +78,7 @@ export default async function ArchitectPage({ params }) {
           </section>
           <section className="lessons">
             <h2>How to study {a.kind === 'Studio' ? 'this studio' : 'this architect'}</h2>
-            <p>{a.study}</p>
+            <Paras text={a.study} />
           </section>
         </div>
 
