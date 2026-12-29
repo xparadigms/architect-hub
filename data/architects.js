@@ -108,7 +108,7 @@ export const architects = [
     ],
     works: [
       { name: 'Villa Savoye', year: 1931, place: 'Poissy', b: 'villa-savoye' },
-      { name: 'Unité d’Habitation', year: 1952, place: 'Marseille' },
+      { name: 'Unité d’Habitation', year: 1952, place: 'Marseille', b: 'unite-dhabitation' },
       { name: 'Notre-Dame du Haut', year: 1955, place: 'Ronchamp', b: 'ronchamp' },
       { name: 'Sainte-Marie de La Tourette', year: 1960, place: 'Éveux' },
       { name: 'Capitol Complex', year: 1962, place: 'Chandigarh' },
@@ -129,7 +129,7 @@ export const architects = [
     works: [
       { name: 'Barcelona Pavilion', year: 1929, place: 'Barcelona', b: 'barcelona-pavilion' },
       { name: 'Villa Tugendhat', year: 1930, place: 'Brno' },
-      { name: 'Farnsworth House', year: 1951, place: 'Plano, Illinois' },
+      { name: 'Farnsworth House', year: 1951, place: 'Plano, Illinois', b: 'farnsworth-house' },
       { name: 'S. R. Crown Hall, IIT', year: 1956, place: 'Chicago' },
       { name: 'Seagram Building', year: 1958, place: 'New York', b: 'seagram-building' },
       { name: 'Neue Nationalgalerie', year: 1968, place: 'Berlin' },
@@ -151,9 +151,9 @@ export const architects = [
       { name: 'Yale University Art Gallery', year: 1953, place: 'New Haven' },
       { name: 'Salk Institute', year: 1965, place: 'La Jolla, California', b: 'salk-institute' },
       { name: 'Phillips Exeter Academy Library', year: 1972, place: 'Exeter, New Hampshire' },
-      { name: 'Kimbell Art Museum', year: 1972, place: 'Fort Worth' },
+      { name: 'Kimbell Art Museum', year: 1972, place: 'Fort Worth', b: 'kimbell-art-museum' },
       { name: 'Indian Institute of Management', year: 1974, place: 'Ahmedabad' },
-      { name: 'National Assembly Building', year: 1982, place: 'Dhaka' },
+      { name: 'National Assembly Building', year: 1982, place: 'Dhaka', b: 'national-assembly-dhaka' },
     ],
     study: 'Section drawings are the key. Compare the Kimbell’s cycloid vault and reflector with the Salk’s interstitial service floors.',
   },
@@ -377,7 +377,7 @@ export const architects = [
     ],
     works: [
       { name: 'Centre Pompidou (with Renzo Piano)', year: 1977, place: 'Paris', b: 'centre-pompidou' },
-      { name: 'Lloyd’s building', year: 1986, place: 'London' },
+      { name: 'Lloyd’s building', year: 1986, place: 'London', b: 'lloyds-building' },
       { name: 'Millennium Dome', year: 1999, place: 'London' },
       { name: 'Madrid-Barajas Airport Terminal 4', year: 2005, place: 'Madrid' },
       { name: 'Senedd', year: 2006, place: 'Cardiff' },
@@ -398,7 +398,7 @@ export const architects = [
     ],
     works: [
       { name: 'Kunsthal', year: 1992, place: 'Rotterdam' },
-      { name: 'Seattle Central Library', year: 2004, place: 'Seattle' },
+      { name: 'Seattle Central Library', year: 2004, place: 'Seattle', b: 'seattle-central-library' },
       { name: 'Casa da Música', year: 2005, place: 'Porto' },
       { name: 'CCTV Headquarters', year: 2012, place: 'Beijing', b: 'cctv-headquarters' },
       { name: 'Fondazione Prada', year: 2015, place: 'Milan' },
@@ -419,7 +419,7 @@ export const architects = [
     ],
     works: [
       { name: 'Dominus Winery', year: 1998, place: 'Napa Valley' },
-      { name: 'Tate Modern', year: 2000, place: 'London' },
+      { name: 'Tate Modern', year: 2000, place: 'London', b: 'tate-modern' },
       { name: 'Allianz Arena', year: 2005, place: 'Munich' },
       { name: 'Beijing National Stadium', year: 2008, place: 'Beijing' },
       { name: 'Elbphilharmonie', year: 2017, place: 'Hamburg', b: 'elbphilharmonie' },

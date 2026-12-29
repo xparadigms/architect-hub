@@ -28,6 +28,7 @@ export default async function BuildingPage({ params }) {
   const related = buildings
     .filter((x) => x.id !== b.id && (x.a.some((id) => b.a.includes(id)) || styles.some((m) => m.b.includes(x.id))))
     .slice(0, 3);
+  const words = [b.summary, ...b.sections.map((x) => x.p), ...(b.look || []), ...b.lessons].join(' ').split(/\s+/).length;
   const facts = { Completed: formatYear(b.year), Built: b.span, Location: `${b.city}, ${b.country}`, Type: b.type, Style: b.style, ...b.facts };
 
   return (
@@ -58,12 +59,19 @@ export default async function BuildingPage({ params }) {
       <div className="detail">
         <div className="prose">
           <p className="summary">{b.summary}</p>
+          <p className="muted small">{b.sections.length + (b.look ? 2 : 1)} sections · about {Math.max(1, Math.round(words / 220))} min read</p>
           {b.sections.map((s) => (
             <section key={s.h}>
               <h2>{s.h}</h2>
               <p>{s.p}</p>
             </section>
           ))}
+          {b.look?.length > 0 && (
+            <section className="look">
+              <h2>What to look for</h2>
+              <ul>{b.look.map((l) => <li key={l}>{l}</li>)}</ul>
+            </section>
+          )}
           <section className="lessons">
             <h2>What to take from it</h2>
             <ol>{b.lessons.map((l) => <li key={l}>{l}</li>)}</ol>

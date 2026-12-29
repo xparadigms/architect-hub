@@ -16,7 +16,7 @@ npm run build && npm start
 
 | Path | Contents |
 | --- | --- |
-| `data/buildings.js` | Building analyses. `deep: true` marks the long-form ones (Sydney Opera House, Azabudai Hills). |
+| `data/buildings.js` | Building analyses: facts, summary, `sections` (Context, Concept, Structure and materials, Experience, Legacy and critique), `look` (what to look for) and `lessons`. `deep: true` marks the longest ones (Sydney Opera House, Azabudai Hills). |
 | `data/architects.js` | The 30 architects and studios. `works[].b` links a work to its analysis. |
 | `data/extras.js` | Movements, study tracks, glossary, reading list, news feeds, yearly calendar. |
 | `data/images.json` | Generated. Photo URLs resolved from Wikipedia; do not edit by hand. |

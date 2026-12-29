@@ -10,7 +10,7 @@ export default function Buildings() {
       <p className="eyebrow">Architecture</p>
       <h1>Building analyses</h1>
       <p className="lede">
-        {buildings.length} landmark works from the Pantheon to Azabudai Hills. Each analysis covers the idea, how it stands up, what it is made of, how it has been judged, and what to take from it.
+        {buildings.length} landmark works from the Parthenon to Azabudai Hills. Each analysis covers the context, the idea, how it stands up, what it is like to be there, how it has been judged, and what to take from it.
       </p>
       <BuildingsExplorer items={items} />
     </div>

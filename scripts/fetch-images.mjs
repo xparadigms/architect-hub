@@ -67,9 +67,13 @@ for (const [title, file] of Object.entries(OVERRIDES)) {
 
 // Keep only files hosted on Wikimedia Commons. Files hosted on en.wikipedia itself are
 // non-free or US-only (common for buildings in countries without freedom of panorama).
+// Logos and diagrams (SVG) are dropped too. In both cases the site falls back to the first gallery photo.
 for (const [title, v] of Object.entries(out)) {
   if (!v.thumb.includes('/wikipedia/commons/')) {
-    console.log('SKIP', title, '(not a Commons file; the site shows a placeholder)');
+    console.log('SKIP', title, '(not a Commons file; falls back to the gallery)');
+    delete out[title];
+  } else if (/\.svg|logo/i.test(v.thumb)) {
+    console.log('SKIP', title, '(logo or diagram; falls back to the gallery)');
     delete out[title];
   }
 }
