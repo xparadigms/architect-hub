@@ -391,6 +391,566 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/South_Gate_of_Ningbo_Museum.jpg/1280px-South_Gate_of_Ningbo_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "page": "https://en.wikipedia.org/wiki/Ningbo_Museum"
  },
+ "Paternoster Vents": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Angel%27s_Wings_sculpture_by_Thomas_Heatherwick%2C_Bishop%27s_Court%2C_London_02.JPG/500px-Angel%27s_Wings_sculpture_by_Thomas_Heatherwick%2C_Bishop%27s_Court%2C_London_02.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 753,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Angel%27s_Wings_sculpture_by_Thomas_Heatherwick%2C_Bishop%27s_Court%2C_London_02.JPG/1280px-Angel%27s_Wings_sculpture_by_Thomas_Heatherwick%2C_Bishop%27s_Court%2C_London_02.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Paternoster_Vents"
+ },
+ "The Rolling Bridge": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/The_Rolling_Bridge_by_Thomas_Heatherwick%2C_Paddington_Basin2.jpg/500px-The_Rolling_Bridge_by_Thomas_Heatherwick%2C_Paddington_Basin2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 375,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/The_Rolling_Bridge_by_Thomas_Heatherwick%2C_Paddington_Basin2.jpg/1280px-The_Rolling_Bridge_by_Thomas_Heatherwick%2C_Paddington_Basin2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/The_Rolling_Bridge"
+ },
+ "East Beach Cafe": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/The_East_Beach_Cafe%2C_Littlehampton_-_geograph.org.uk_-_1407279.jpg/500px-The_East_Beach_Cafe%2C_Littlehampton_-_geograph.org.uk_-_1407279.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 281,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/a/a3/The_East_Beach_Cafe%2C_Littlehampton_-_geograph.org.uk_-_1407279.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/East_Beach_Cafe"
+ },
+ "UK pavilion at Expo 2010": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/A_picture_from_China_every_day_241.jpg/500px-A_picture_from_China_every_day_241.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 375,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/A_picture_from_China_every_day_241.jpg/1280px-A_picture_from_China_every_day_241.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/UK_Pavilion"
+ },
+ "Laverstoke Mill": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bombay_Sapphire_distillery%2C_Laverstoke_01.jpg/500px-Bombay_Sapphire_distillery%2C_Laverstoke_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bombay_Sapphire_distillery%2C_Laverstoke_01.jpg/1280px-Bombay_Sapphire_distillery%2C_Laverstoke_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Laverstoke_Mill"
+ },
+ "The Hive, Singapore": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/The_Hive%2C_NTU_%28I%29.jpg/500px-The_Hive%2C_NTU_%28I%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 357,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/The_Hive%2C_NTU_%28I%29.jpg/1280px-The_Hive%2C_NTU_%28I%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/UOB_Innovation_Hub"
+ },
+ "The Bund Finance Center": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/The_Bund_Finance_Center_in_Shanghai.jpg/500px-The_Bund_Finance_Center_in_Shanghai.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 422,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/The_Bund_Finance_Center_in_Shanghai.jpg/1280px-The_Bund_Finance_Center_in_Shanghai.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/The_Bund_Finance_Center"
+ },
+ "Zeitz Museum of Contemporary Art Africa": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Zeitz_Museum_of_Contemporary_Art_Africa%2C_Cape_Town_%28_1050775%29.jpg/500px-Zeitz_Museum_of_Contemporary_Art_Africa%2C_Cape_Town_%28_1050775%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 625,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Zeitz_Museum_of_Contemporary_Art_Africa%2C_Cape_Town_%28_1050775%29.jpg/1280px-Zeitz_Museum_of_Contemporary_Art_Africa%2C_Cape_Town_%28_1050775%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Zeitz_Museum_of_Contemporary_Art_Africa"
+ },
+ "Coal Drops Yard": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Coal_Drops_Yard_0606.jpg/500px-Coal_Drops_Yard_0606.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 375,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Coal_Drops_Yard_0606.jpg/1280px-Coal_Drops_Yard_0606.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Coal_Drops_Yard"
+ },
+ "Vessel (structure)": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Hudson_Yards_Plaza_March_2019_53.jpg/500px-Hudson_Yards_Plaza_March_2019_53.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 375,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Hudson_Yards_Plaza_March_2019_53.jpg/1280px-Hudson_Yards_Plaza_March_2019_53.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Vessel_(structure)"
+ },
+ "Lantern House": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Lantern_House_%2855380816856%29.jpg/500px-Lantern_House_%2855380816856%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 500,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Lantern_House_%2855380816856%29.jpg/1280px-Lantern_House_%2855380816856%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Lantern_House"
+ },
+ "Kunsthal": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Kunsthal_Rotterdam.JPG/500px-Kunsthal_Rotterdam.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 274,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Kunsthal_Rotterdam.JPG/1280px-Kunsthal_Rotterdam.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Kunsthal"
+ },
+ "Embassy of the Netherlands, Berlin": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Be_Dutch_Embassy_01.JPG/500px-Be_Dutch_Embassy_01.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 402,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Be_Dutch_Embassy_01.JPG/1280px-Be_Dutch_Embassy_01.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Embassy_of_the_Netherlands,_Berlin"
+ },
+ "McCormick Tribune Campus Center": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/MTCCfront.jpg/500px-MTCCfront.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 331,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/MTCCfront.jpg/1280px-MTCCfront.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/McCormick_Tribune_Campus_Center"
+ },
+ "Casa da Música": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/General_views_of_Casa_da_M%C3%BAsica_66.jpg/500px-General_views_of_Casa_da_M%C3%BAsica_66.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/General_views_of_Casa_da_M%C3%BAsica_66.jpg/1280px-General_views_of_Casa_da_M%C3%BAsica_66.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Casa_da_M%C3%BAsica"
+ },
+ "Dee and Charles Wyly Theatre": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Dallas_Wyly_Theatre_01.jpg/500px-Dallas_Wyly_Theatre_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 501,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/4/45/Dallas_Wyly_Theatre_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Dee_and_Charles_Wyly_Theatre"
+ },
+ "Shenzhen Stock Exchange": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Shenzhen_Stock_Exchange_2014.jpg/500px-Shenzhen_Stock_Exchange_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 375,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Shenzhen_Stock_Exchange_2014.jpg/1280px-Shenzhen_Stock_Exchange_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Shenzhen_Stock_Exchange"
+ },
+ "De Rotterdam": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/De_Rotterdam%2C_September_2019_-_01.jpg/500px-De_Rotterdam%2C_September_2019_-_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 567,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/De_Rotterdam%2C_September_2019_-_01.jpg/1280px-De_Rotterdam%2C_September_2019_-_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/De_Rotterdam"
+ },
+ "Garage Museum of Contemporary Art": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%9C%D1%83%D0%B7%D0%B5%D1%8F_%D1%81%D0%BE%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B0_%C2%AB%D0%93%D0%B0%D1%80%D0%B0%D0%B6%C2%BB.jpg/500px-%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%9C%D1%83%D0%B7%D0%B5%D1%8F_%D1%81%D0%BE%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B0_%C2%AB%D0%93%D0%B0%D1%80%D0%B0%D0%B6%C2%BB.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%9C%D1%83%D0%B7%D0%B5%D1%8F_%D1%81%D0%BE%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B0_%C2%AB%D0%93%D0%B0%D1%80%D0%B0%D0%B6%C2%BB.jpg/1280px-%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%9C%D1%83%D0%B7%D0%B5%D1%8F_%D1%81%D0%BE%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B0_%C2%AB%D0%93%D0%B0%D1%80%D0%B0%D0%B6%C2%BB.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Garage_Museum_of_Contemporary_Art"
+ },
+ "Fondazione Prada": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Fondazione_Prada%2C_Milan.jpg/500px-Fondazione_Prada%2C_Milan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Fondazione_Prada%2C_Milan.jpg/1280px-Fondazione_Prada%2C_Milan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Fondazione_Prada"
+ },
+ "Taipei Performing Arts Center": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Taipei_Performing_Arts_Center_07.23_%282%29.jpg/500px-Taipei_Performing_Arts_Center_07.23_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Taipei_Performing_Arts_Center_07.23_%282%29.jpg/1280px-Taipei_Performing_Arts_Center_07.23_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Taipei_Performing_Arts_Center"
+ },
+ "Paimio Sanatorium": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Paimio_Sanatorium2.jpg/500px-Paimio_Sanatorium2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Paimio_Sanatorium2.jpg/1280px-Paimio_Sanatorium2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Paimio_Sanatorium"
+ },
+ "Johnson Wax Headquarters": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Racine_October_2023_102_%28S._C._Johnson_and_Son_Administration_Building_and_Research_Tower%29.jpg/500px-Racine_October_2023_102_%28S._C._Johnson_and_Son_Administration_Building_and_Research_Tower%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Racine_October_2023_102_%28S._C._Johnson_and_Son_Administration_Building_and_Research_Tower%29.jpg/1280px-Racine_October_2023_102_%28S._C._Johnson_and_Son_Administration_Building_and_Research_Tower%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Johnson_Wax_Headquarters"
+ },
+ "Menil Collection": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/MenilCollection.JPG/500px-MenilCollection.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 375,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/MenilCollection.JPG/1280px-MenilCollection.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Menil_Collection"
+ },
+ "Walt Disney Concert Hall": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Walt_Disney_Concert_Hall%2C_LA%2C_CA%2C_jjron_22.03.2012.jpg/500px-Walt_Disney_Concert_Hall%2C_LA%2C_CA%2C_jjron_22.03.2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 241,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Walt_Disney_Concert_Hall%2C_LA%2C_CA%2C_jjron_22.03.2012.jpg/1280px-Walt_Disney_Concert_Hall%2C_LA%2C_CA%2C_jjron_22.03.2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Walt_Disney_Concert_Hall"
+ },
+ "30 St Mary Axe": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/30_St_Mary_Axe%2C_%27Gherkin%27.JPG/500px-30_St_Mary_Axe%2C_%27Gherkin%27.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 667,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/8/8e/30_St_Mary_Axe%2C_%27Gherkin%27.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/The_Gherkin"
+ },
+ "Chichu Art Museum": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/150505_Chichu_Art_Museum_Naoshima_Island_Kagawa_pref_Japan01s3.jpg/500px-150505_Chichu_Art_Museum_Naoshima_Island_Kagawa_pref_Japan01s3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/150505_Chichu_Art_Museum_Naoshima_Island_Kagawa_pref_Japan01s3.jpg/1280px-150505_Chichu_Art_Museum_Naoshima_Island_Kagawa_pref_Japan01s3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Chichu_Art_Museum"
+ },
+ "Beijing National Stadium": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Beijing_China_Beijing-National-Stadium-01.jpg/500px-Beijing_China_Beijing-National-Stadium-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 226,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Beijing_China_Beijing-National-Stadium-01.jpg/1280px-Beijing_China_Beijing-National-Stadium-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Beijing_National_Stadium"
+ },
+ "Rolex Learning Center": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Rolex_Learning_center.jpg/500px-Rolex_Learning_center.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Rolex_Learning_center.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Rolex_Learning_Center"
+ },
+ "Bulguksa": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg/500px-Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 385,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg/1280px-Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Bulguksa"
+ },
+ "Seokguram": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Front_view_of_Seokguram_from_front_chamber.jpg/500px-Front_view_of_Seokguram_from_front_chamber.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 366,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Front_view_of_Seokguram_from_front_chamber.jpg/1280px-Front_view_of_Seokguram_from_front_chamber.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Seokguram"
+ },
+ "Buseoksa": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/%EB%B6%80%EC%84%9D%EC%82%AC_%EB%AC%B4%EB%9F%89%EC%88%98%EC%A0%84.jpg/500px-%EB%B6%80%EC%84%9D%EC%82%AC_%EB%AC%B4%EB%9F%89%EC%88%98%EC%A0%84.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/%EB%B6%80%EC%84%9D%EC%82%AC_%EB%AC%B4%EB%9F%89%EC%88%98%EC%A0%84.jpg/1280px-%EB%B6%80%EC%84%9D%EC%82%AC_%EB%AC%B4%EB%9F%89%EC%88%98%EC%A0%84.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Buseoksa"
+ },
+ "Jongmyo": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Jeongjeon%2C_Jongmyo_%28Autumn%2C_2012%29.jpg/500px-Jeongjeon%2C_Jongmyo_%28Autumn%2C_2012%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 269,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Jeongjeon%2C_Jongmyo_%28Autumn%2C_2012%29.jpg/1280px-Jeongjeon%2C_Jongmyo_%28Autumn%2C_2012%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Jongmyo"
+ },
+ "Gyeongbokgung": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/500px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/1280px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Gyeongbokgung"
+ },
+ "Changdeokgung": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg/500px-%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 285,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg/1280px-%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Changdeokgung"
+ },
+ "Haeinsa": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/%ED%95%9C%EA%B5%AD_%EB%AC%B8%ED%99%94_%EC%97%AC%ED%96%89_%EC%9D%8C%EC%8B%9D_%ED%95%B4%EC%9D%B8%EC%82%AC003.jpg/500px-%ED%95%9C%EA%B5%AD_%EB%AC%B8%ED%99%94_%EC%97%AC%ED%96%89_%EC%9D%8C%EC%8B%9D_%ED%95%B4%EC%9D%B8%EC%82%AC003.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 281,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/%ED%95%9C%EA%B5%AD_%EB%AC%B8%ED%99%94_%EC%97%AC%ED%96%89_%EC%9D%8C%EC%8B%9D_%ED%95%B4%EC%9D%B8%EC%82%AC003.jpg/1280px-%ED%95%9C%EA%B5%AD_%EB%AC%B8%ED%99%94_%EC%97%AC%ED%96%89_%EC%9D%8C%EC%8B%9D_%ED%95%B4%EC%9D%B8%EC%82%AC003.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Haeinsa"
+ },
+ "Soswaewon": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Korea-Damyang-Soswaewon_in_spring-01.jpg/500px-Korea-Damyang-Soswaewon_in_spring-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 375,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Korea-Damyang-Soswaewon_in_spring-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Soswaewon"
+ },
+ "Byeongsan Seowon": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/%EB%B3%91%EC%82%B0%EC%84%9C%EC%9B%90-1.jpg/500px-%EB%B3%91%EC%82%B0%EC%84%9C%EC%9B%90-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 281,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/%EB%B3%91%EC%82%B0%EC%84%9C%EC%9B%90-1.jpg/1280px-%EB%B3%91%EC%82%B0%EC%84%9C%EC%9B%90-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Byeongsan_Seowon"
+ },
+ "Hwaseong Fortress": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Hwaseong_Fortress%2C_Suwon%2C_Gyeonggi-do%2C_Republic_of_Korea_%282%29.jpg/500px-Hwaseong_Fortress%2C_Suwon%2C_Gyeonggi-do%2C_Republic_of_Korea_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 375,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Hwaseong_Fortress%2C_Suwon%2C_Gyeonggi-do%2C_Republic_of_Korea_%282%29.jpg/1280px-Hwaseong_Fortress%2C_Suwon%2C_Gyeonggi-do%2C_Republic_of_Korea_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Hwaseong_Fortress"
+ },
+ "Leeum Museum of Art": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Leeum%2C_Samsung_Museum_of_Art.jpg/500px-Leeum%2C_Samsung_Museum_of_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 332,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Leeum%2C_Samsung_Museum_of_Art.jpg/1280px-Leeum%2C_Samsung_Museum_of_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Leeum_Museum_of_Art"
+ },
+ "National Museum of Korea": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg/500px-National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg/1280px-National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/National_Museum_of_Korea"
+ },
+ "Busan Cinema Center": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Busan_Cinema_Center_BIFF_2023.jpg/500px-Busan_Cinema_Center_BIFF_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 281,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Busan_Cinema_Center_BIFF_2023.jpg/1280px-Busan_Cinema_Center_BIFF_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Busan_Cinema_Center"
+ },
+ "Seoul City Hall": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Seoul_City_Hall_from_Plaza.jpg/500px-Seoul_City_Hall_from_Plaza.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 332,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Seoul_City_Hall_from_Plaza.jpg/1280px-Seoul_City_Hall_from_Plaza.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Seoul_City_Hall"
+ },
+ "Museum SAN": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Museum_SAN.tif/lossy-page1-500px-Museum_SAN.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 621,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Museum_SAN.tif/lossy-page1-1280px-Museum_SAN.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Museum_SAN"
+ },
+ "Seoullo 7017": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Seoullo_7017_Overview_%285%29.jpg/500px-Seoullo_7017_Overview_%285%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 281,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Seoullo_7017_Overview_%285%29.jpg/1280px-Seoullo_7017_Overview_%285%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Seoullo_7017"
+ },
+ "Ise Shrine": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Naiku_04.jpg/500px-Naiku_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Naiku_04.jpg/1280px-Naiku_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Ise_Shrine"
+ },
+ "Tōdai-ji": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/T%C5%8Ddai-ji_Kon-d%C5%8D.jpg/500px-T%C5%8Ddai-ji_Kon-d%C5%8D.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 400,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/T%C5%8Ddai-ji_Kon-d%C5%8D.jpg/1280px-T%C5%8Ddai-ji_Kon-d%C5%8D.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/T%C5%8Ddai-ji"
+ },
+ "Byōdō-in": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Phoenix_Hall%2C_Byodo-in%2C_November_2016_-01.jpg/500px-Phoenix_Hall%2C_Byodo-in%2C_November_2016_-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 261,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Phoenix_Hall%2C_Byodo-in%2C_November_2016_-01.jpg/1280px-Phoenix_Hall%2C_Byodo-in%2C_November_2016_-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/By%C5%8Dd%C5%8D-in"
+ },
+ "Itsukushima Shrine": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Itsukushima_Shrine_Torii_Gate_%2813890465459%29.jpg/500px-Itsukushima_Shrine_Torii_Gate_%2813890465459%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 375,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Itsukushima_Shrine_Torii_Gate_%2813890465459%29.jpg/1280px-Itsukushima_Shrine_Torii_Gate_%2813890465459%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Itsukushima_Shrine"
+ },
+ "Kinkaku-ji": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg/500px-Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 750,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg/1280px-Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Kinkaku-ji"
+ },
+ "Ryōan-ji": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Kare-sansui_zen_garden%2C_Ry%C5%8Dan-ji%2C_Kyoto_20190416_1.jpg/500px-Kare-sansui_zen_garden%2C_Ry%C5%8Dan-ji%2C_Kyoto_20190416_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 336,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Kare-sansui_zen_garden%2C_Ry%C5%8Dan-ji%2C_Kyoto_20190416_1.jpg/1280px-Kare-sansui_zen_garden%2C_Ry%C5%8Dan-ji%2C_Kyoto_20190416_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Ry%C5%8Dan-ji"
+ },
+ "Himeji Castle": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Himeji_castle_in_may_2015.jpg/500px-Himeji_castle_in_may_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Himeji_castle_in_may_2015.jpg/1280px-Himeji_castle_in_may_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Himeji_Castle"
+ },
+ "Kiyomizu-dera": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Kiyomizu.jpg/500px-Kiyomizu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 334,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Kiyomizu.jpg/1280px-Kiyomizu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Kiyomizu-dera"
+ },
+ "Imperial Hotel, Tokyo": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Imperial_Hotel_Tokyo.JPG/500px-Imperial_Hotel_Tokyo.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 567,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Imperial_Hotel_Tokyo.JPG/1280px-Imperial_Hotel_Tokyo.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Imperial_Hotel,_Tokyo"
+ },
+ "Hiroshima Peace Memorial Museum": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Hiroshima_Peace_Memorial_Museum_2009.jpg/500px-Hiroshima_Peace_Memorial_Museum_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 228,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Hiroshima_Peace_Memorial_Museum_2009.jpg/1280px-Hiroshima_Peace_Memorial_Museum_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Hiroshima_Peace_Memorial_Museum"
+ },
+ "National Museum of Western Art": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/National_museum_of_western_art05s3200.jpg/500px-National_museum_of_western_art05s3200.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 335,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/National_museum_of_western_art05s3200.jpg/1280px-National_museum_of_western_art05s3200.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/National_Museum_of_Western_Art"
+ },
+ "St. Mary's Cathedral, Tokyo": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/20030702_2_July_2003_Tokyo_Cathedorale_1_Tange_Kenzou_Sekiguchi_Tokyo_Japan_b.jpg/500px-20030702_2_July_2003_Tokyo_Cathedorale_1_Tange_Kenzou_Sekiguchi_Tokyo_Japan_b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 374,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/20030702_2_July_2003_Tokyo_Cathedorale_1_Tange_Kenzou_Sekiguchi_Tokyo_Japan_b.jpg/1280px-20030702_2_July_2003_Tokyo_Cathedorale_1_Tange_Kenzou_Sekiguchi_Tokyo_Japan_b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/St._Mary%27s_Cathedral,_Tokyo"
+ },
+ "Row House in Sumiyoshi": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Azuma_house.JPG/500px-Azuma_house.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 667,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Azuma_house.JPG/1280px-Azuma_house.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Row_House_in_Sumiyoshi"
+ },
+ "Tokyo International Forum": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Tokyo_International_Forum_-_Marunouchi.jpg/500px-Tokyo_International_Forum_-_Marunouchi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 375,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Tokyo_International_Forum_-_Marunouchi.jpg/1280px-Tokyo_International_Forum_-_Marunouchi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Tokyo_International_Forum"
+ },
+ "Miho Museum": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Miho_museum02n3872.jpg/500px-Miho_museum02n3872.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 335,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Miho_museum02n3872.jpg/1280px-Miho_museum02n3872.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Miho_Museum"
+ },
+ "Kyōto Station": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Kyoto-STA_Central.jpg/500px-Kyoto-STA_Central.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Kyoto-STA_Central.jpg/1280px-Kyoto-STA_Central.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Ky%C5%8Dto_Station"
+ },
+ "Tama Art University Library": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Tama_bijutsu_daigaku_library.jpg/500px-Tama_bijutsu_daigaku_library.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/9/96/Tama_bijutsu_daigaku_library.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Tama_Art_University_Library"
+ },
+ "Nezu Museum": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2018_Nezu_Museum_1.jpg/500px-2018_Nezu_Museum_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 327,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2018_Nezu_Museum_1.jpg/1280px-2018_Nezu_Museum_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Nezu_Museum"
+ },
+ "Teshima Art Museum": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Teshima_Art_Museum_exterior_view_201310.jpg/500px-Teshima_Art_Museum_exterior_view_201310.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Teshima_Art_Museum_exterior_view_201310.jpg/1280px-Teshima_Art_Museum_exterior_view_201310.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Teshima_Art_Museum"
+ },
+ "Royal Exhibition Building": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Royal_exhibition_building_tulips_straight.jpg/500px-Royal_exhibition_building_tulips_straight.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 345,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Royal_exhibition_building_tulips_straight.jpg/1280px-Royal_exhibition_building_tulips_straight.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Royal_Exhibition_Building"
+ },
+ "Queen Victoria Building": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Sydney_%28AU%29%2C_Queen_Victoria_Building_--_2019_--_3580.jpg/500px-Sydney_%28AU%29%2C_Queen_Victoria_Building_--_2019_--_3580.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 375,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Sydney_%28AU%29%2C_Queen_Victoria_Building_--_2019_--_3580.jpg/1280px-Sydney_%28AU%29%2C_Queen_Victoria_Building_--_2019_--_3580.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Queen_Victoria_Building"
+ },
+ "Sydney Harbour Bridge": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sydney_Harbour_Bridge-16_October_2025.jpg/500px-Sydney_Harbour_Bridge-16_October_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 281,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sydney_Harbour_Bridge-16_October_2025.jpg/1280px-Sydney_Harbour_Bridge-16_October_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Sydney_Harbour_Bridge"
+ },
+ "Shrine of Remembrance": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Shrine_of_Rememberance_%2811884180023%29.jpg/500px-Shrine_of_Rememberance_%2811884180023%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Shrine_of_Rememberance_%2811884180023%29.jpg/1280px-Shrine_of_Rememberance_%2811884180023%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Shrine_of_Remembrance"
+ },
+ "Rose Seidler House": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/RoseSeidlerHouse.jpg/500px-RoseSeidlerHouse.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/4/48/RoseSeidlerHouse.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Rose_Seidler_House"
+ },
+ "Australia Square": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Australia_Square_Sydney_2007.JPG/500px-Australia_Square_Sydney_2007.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 335,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Australia_Square_Sydney_2007.JPG/1280px-Australia_Square_Sydney_2007.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Australia_Square"
+ },
+ "Sirius building": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Sirius_Sydney_04.jpg/500px-Sirius_Sydney_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 438,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Sirius_Sydney_04.jpg/1280px-Sirius_Sydney_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Sirius_Building"
+ },
+ "Parliament House, Canberra": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Parliament_House_at_dusk%2C_Canberra_ACT.jpg/500px-Parliament_House_at_dusk%2C_Canberra_ACT.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Parliament_House_at_dusk%2C_Canberra_ACT.jpg/1280px-Parliament_House_at_dusk%2C_Canberra_ACT.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Parliament_House,_Canberra"
+ },
+ "Aurora Place": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Aurora_Place%2C_August_2010.jpg/500px-Aurora_Place%2C_August_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 832,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Aurora_Place%2C_August_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Aurora_Place"
+ },
+ "Federation Square": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Fed_Square%2C_Melbourne%2C_west_view_20230219_1.jpg/500px-Fed_Square%2C_Melbourne%2C_west_view_20230219_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Fed_Square%2C_Melbourne%2C_west_view_20230219_1.jpg/1280px-Fed_Square%2C_Melbourne%2C_west_view_20230219_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Federation_Square"
+ },
+ "Southern Cross railway station": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Southern_Cross_station_entrance_%2815_August_2024%29.jpg/500px-Southern_Cross_station_entrance_%2815_August_2024%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 217,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Southern_Cross_station_entrance_%2815_August_2024%29.jpg/1280px-Southern_Cross_station_entrance_%2815_August_2024%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Southern_Cross_railway_station"
+ },
+ "Council House 2": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/CouncilHouse2.jpg/500px-CouncilHouse2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 667,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/f/f7/CouncilHouse2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Council_House_2"
+ },
+ "Museum of Old and New Art": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Staircase_MONA.jpg/500px-Staircase_MONA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 333,
+  "full": "https://upload.wikimedia.org/wikipedia/commons/3/36/Staircase_MONA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Museum_of_Old_and_New_Art"
+ },
+ "One Central Park": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/%281%29Central_building_Broadway_Sydney-1.jpg/500px-%281%29Central_building_Broadway_Sydney-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 365,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/%281%29Central_building_Broadway_Sydney-1.jpg/1280px-%281%29Central_building_Broadway_Sydney-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/One_Central_Park"
+ },
+ "Dr Chau Chak Wing Building": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Dr_Chau_Chak_Wing_Building_from_The_Goods_Line_%2827438092220%29.jpg/500px-Dr_Chau_Chak_Wing_Building_from_The_Goods_Line_%2827438092220%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 745,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Dr_Chau_Chak_Wing_Building_from_The_Goods_Line_%2827438092220%29.jpg/1280px-Dr_Chau_Chak_Wing_Building_from_The_Goods_Line_%2827438092220%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Dr_Chau_Chak_Wing_Building"
+ },
+ "Art Gallery of New South Wales": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Art_Gallery_of_New_South_Wales%2C_2022%2C_09.jpg/500px-Art_Gallery_of_New_South_Wales%2C_2022%2C_09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "w": 500,
+  "h": 327,
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Art_Gallery_of_New_South_Wales%2C_2022%2C_09.jpg/1280px-Art_Gallery_of_New_South_Wales%2C_2022%2C_09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Art_Gallery_of_New_South_Wales"
+ },
  "Tadao Ando": {
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Tadao_Ando_2004_%284x5_cropped%29.jpg/500px-Tadao_Ando_2004_%284x5_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "w": 500,
@@ -530,13 +1090,6 @@
   "h": 750,
   "full": "https://upload.wikimedia.org/wikipedia/commons/6/64/Peter_Zumthor-09199.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "page": "https://en.wikipedia.org/wiki/Peter_Zumthor"
- },
- "Rolex Learning Center": {
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Rolex_Learning_center.jpg/500px-Rolex_Learning_center.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "w": 500,
-  "h": 333,
-  "full": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Rolex_Learning_center.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "page": "https://en.wikipedia.org/wiki/Rolex_Learning_Center"
  },
  "Kengo Kuma": {
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kengo_Kuma_at_Strelka_Institute.jpg/500px-Kengo_Kuma_at_Strelka_Institute.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",

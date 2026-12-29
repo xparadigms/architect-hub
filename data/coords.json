@@ -247,6 +247,350 @@
   45.48583,
   9.19028
  ],
+ "paternoster-vents": [
+  51.51434,
+  -0.10046
+ ],
+ "rolling-bridge": [
+  51.51839,
+  -0.17474
+ ],
+ "east-beach-cafe": [
+  50.80286,
+  -0.53249
+ ],
+ "uk-pavilion-expo-2010": [
+  31.18611,
+  121.4725
+ ],
+ "bombay-sapphire-distillery": [
+  51.2351,
+  -1.2964
+ ],
+ "learning-hub-ntu": [
+  1.34321,
+  103.68259
+ ],
+ "bund-finance-centre": [
+  31.22887,
+  121.49351
+ ],
+ "zeitz-mocaa": [
+  -33.9084,
+  18.423
+ ],
+ "coal-drops-yard": [
+  51.53634,
+  -0.12644
+ ],
+ "vessel": [
+  40.7538,
+  -74.0022
+ ],
+ "lantern-house": [
+  40.745,
+  -74.00639
+ ],
+ "kunsthal-rotterdam": [
+  51.911,
+  4.473
+ ],
+ "congrexpo-lille": [
+  50.63639,
+  3.07472
+ ],
+ "netherlands-embassy-berlin": [
+  52.51528,
+  13.41194
+ ],
+ "mccormick-tribune-campus-center": [
+  41.83566,
+  -87.62584
+ ],
+ "casa-da-musica": [
+  41.15861,
+  -8.63083
+ ],
+ "wyly-theatre": [
+  32.78998,
+  -96.79642
+ ],
+ "shenzhen-stock-exchange": [
+  22.54426,
+  114.04883
+ ],
+ "garage-museum": [
+  55.72786,
+  37.6016
+ ],
+ "qatar-national-library": [
+  25.2825,
+  51.54028
+ ],
+ "taipei-performing-arts-center": [
+  25.085,
+  121.52417
+ ],
+ "paimio-sanatorium": [
+  60.465,
+  22.73472
+ ],
+ "johnson-wax-headquarters": [
+  42.71361,
+  -87.79083
+ ],
+ "la-tourette": [
+  45.81944,
+  4.6225
+ ],
+ "menil-collection": [
+  29.73722,
+  -95.39861
+ ],
+ "reichstag-dome": [
+  52.51861,
+  13.37611
+ ],
+ "walt-disney-concert-hall": [
+  34.05528,
+  -118.25
+ ],
+ "30-st-mary-axe": [
+  51.51444,
+  -0.08028
+ ],
+ "chichu-art-museum": [
+  34.44976,
+  133.9858
+ ],
+ "beijing-national-stadium": [
+  39.99167,
+  116.39056
+ ],
+ "maxxi": [
+  41.929,
+  12.466
+ ],
+ "rolex-learning-center": [
+  46.51833,
+  6.56806
+ ],
+ "bulguksa": [
+  35.79,
+  129.33222
+ ],
+ "seokguram": [
+  35.795,
+  129.34917
+ ],
+ "buseoksa-muryangsujeon": [
+  36.99889,
+  128.6875
+ ],
+ "gyeongbokgung": [
+  37.57988,
+  126.9768
+ ],
+ "changdeokgung": [
+  37.57944,
+  126.99278
+ ],
+ "haeinsa-janggyeong-panjeon": [
+  35.8,
+  128.1
+ ],
+ "byeongsan-seowon": [
+  36.54028,
+  128.55278
+ ],
+ "hwaseong-fortress": [
+  37.27222,
+  127.00833
+ ],
+ "sewoon-sangga": [
+  37.5693,
+  126.9952
+ ],
+ "seoul-olympic-stadium": [
+  37.51589,
+  127.07275
+ ],
+ "leeum-museum": [
+  37.53797,
+  126.99949
+ ],
+ "snu-museum-of-art": [
+  37.4665,
+  126.95
+ ],
+ "national-museum-of-korea": [
+  37.5239,
+  126.9803
+ ],
+ "busan-cinema-center": [
+  35.1712,
+  129.1272
+ ],
+ "seoul-city-hall": [
+  37.56641,
+  126.97782
+ ],
+ "mmca-seoul": [
+  37.5785,
+  126.98
+ ],
+ "dongdaemun-design-plaza": [
+  37.5669,
+  127.0094
+ ],
+ "asia-culture-center": [
+  35.14724,
+  126.92069
+ ],
+ "lotte-world-tower": [
+  37.5125,
+  127.10278
+ ],
+ "seoullo-7017": [
+  37.55698,
+  126.97477
+ ],
+ "ise-grand-shrine": [
+  34.455,
+  136.72583
+ ],
+ "todai-ji": [
+  34.68917,
+  135.83972
+ ],
+ "byodo-in-phoenix-hall": [
+  34.88944,
+  135.80778
+ ],
+ "kinkaku-ji": [
+  35.0395,
+  135.7285
+ ],
+ "ryoan-ji": [
+  35.03444,
+  135.71833
+ ],
+ "himeji-castle": [
+  34.83944,
+  134.69389
+ ],
+ "kiyomizu-dera": [
+  34.995,
+  135.785
+ ],
+ "imperial-hotel-tokyo": [
+  35.67231,
+  139.75822
+ ],
+ "hiroshima-peace-memorial-museum": [
+  34.39167,
+  132.45194
+ ],
+ "st-marys-cathedral-tokyo": [
+  35.71417,
+  139.72667
+ ],
+ "row-house-sumiyoshi": [
+  34.61053,
+  135.49234
+ ],
+ "tokyo-international-forum": [
+  35.67694,
+  139.76417
+ ],
+ "miho-museum": [
+  34.91461,
+  136.02289
+ ],
+ "kyoto-station": [
+  34.98556,
+  135.75861
+ ],
+ "nezu-museum": [
+  35.66215,
+  139.71703
+ ],
+ "teshima-art-museum": [
+  34.48972,
+  134.09139
+ ],
+ "royal-exhibition-building": [
+  -37.80472,
+  144.97139
+ ],
+ "queen-victoria-building": [
+  -33.87176,
+  151.20667
+ ],
+ "sydney-harbour-bridge": [
+  -33.85222,
+  151.21056
+ ],
+ "shrine-of-remembrance": [
+  -37.83056,
+  144.97344
+ ],
+ "rose-seidler-house": [
+  -33.7097,
+  151.1419
+ ],
+ "australia-square": [
+  -33.865,
+  151.20778
+ ],
+ "sirius-building": [
+  -33.8577,
+  151.2079
+ ],
+ "parliament-house-canberra": [
+  -35.30806,
+  149.12444
+ ],
+ "boyd-education-centre": [
+  -34.889,
+  150.5003
+ ],
+ "aurora-place": [
+  -33.86497,
+  151.21195
+ ],
+ "national-museum-of-australia": [
+  -35.29306,
+  149.12083
+ ],
+ "federation-square": [
+  -37.8178,
+  144.96871
+ ],
+ "southern-cross-station": [
+  -37.8184,
+  144.9524
+ ],
+ "council-house-2": [
+  -37.81417,
+  144.96661
+ ],
+ "mona-hobart": [
+  -42.81278,
+  147.26111
+ ],
+ "one-central-park": [
+  -33.8843,
+  151.2003
+ ],
+ "dr-chau-chak-wing-building": [
+  -33.88108,
+  151.20136
+ ],
+ "sydney-modern": [
+  -33.8686,
+  151.2172
+ ],
  "sesc-pompeia": [
   -23.5257,
   -46.6839
@@ -262,5 +606,133 @@
  "ningbo-museum": [
   29.8168,
   121.5423
+ ],
+ "aberystwyth-artists-studios": [
+  52.4157,
+  -4.0629
+ ],
+ "maggies-leeds": [
+  53.8068,
+  -1.5206
+ ],
+ "eden-singapore": [
+  1.311,
+  103.829
+ ],
+ "1000-trees": [
+  31.251,
+  121.442
+ ],
+ "google-bay-view": [
+  37.4215,
+  -122.0605
+ ],
+ "xian-ccbd": [
+  34.201,
+  108.948
+ ],
+ "villa-dallava": [
+  48.8467,
+  2.218
+ ],
+ "educatorium": [
+  52.0855,
+  5.1717
+ ],
+ "maison-a-bordeaux": [
+  44.833,
+  -0.526
+ ],
+ "milstein-hall": [
+  42.4512,
+  -76.4838
+ ],
+ "de-rotterdam": [
+  51.9066,
+  4.4884
+ ],
+ "fondazione-prada": [
+  45.444,
+  9.205
+ ],
+ "axel-springer-campus": [
+  52.5083,
+  13.3985
+ ],
+ "galleria-gwanggyo": [
+  37.2853,
+  127.0573
+ ],
+ "bruder-klaus-field-chapel": [
+  50.5936,
+  6.7258
+ ],
+ "jongmyo": [
+  37.5746,
+  126.9942
+ ],
+ "soswaewon": [
+  35.184,
+  127.012
+ ],
+ "french-embassy-seoul": [
+  37.5625,
+  126.9665
+ ],
+ "space-group-building": [
+  37.579,
+  126.987
+ ],
+ "kyungdong-church": [
+  37.565,
+  127.003
+ ],
+ "podo-hotel": [
+  33.312,
+  126.388
+ ],
+ "ewha-campus-complex": [
+  37.5617,
+  126.9468
+ ],
+ "mimesis-art-museum": [
+  37.7095,
+  126.685
+ ],
+ "museum-san": [
+  37.415,
+  127.824
+ ],
+ "amorepacific-headquarters": [
+  37.529,
+  126.9685
+ ],
+ "songeun-art-space": [
+  37.5245,
+  127.044
+ ],
+ "itsukushima-shrine": [
+  34.296,
+  132.3198
+ ],
+ "national-museum-of-western-art": [
+  35.7154,
+  139.7758
+ ],
+ "prada-aoyama": [
+  35.6628,
+  139.7147
+ ],
+ "tama-art-university-library": [
+  35.6137,
+  139.3505
+ ],
+ "magney-house": [
+  -36.013,
+  150.156
+ ],
+ "uluru-kata-tjuta-cultural-centre": [
+  -25.353,
+  131.021
  ]
 }

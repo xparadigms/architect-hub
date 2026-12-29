@@ -67,9 +67,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .brand-mark { width: 1rem; height: 1rem; border: 2px solid var(--ink); border-bottom-width: 6px; display: inline-block; }
 .menu-btn { display: none; font: inherit; font-size: 0.9rem; background: none; color: var(--ink); border: 1px solid var(--line); border-radius: var(--radius); padding: 0.4rem 0.85rem; cursor: pointer; }
 .site-header nav { display: flex; flex-direction: column; margin-top: 2.25rem; }
-.site-header nav a { text-decoration: none; font-size: 0.98rem; color: var(--muted); padding: 0.7rem 0 0.7rem 0.9rem; border-left: 2px solid var(--line); }
+.site-header nav a { text-decoration: none; font-size: 0.98rem; color: var(--muted); padding: 0.7rem 0; }
 .site-header nav a:hover { color: var(--ink); }
-.site-header nav a[aria-current='page'] { color: var(--ink); border-left-color: var(--accent); font-weight: 500; }
+.site-header nav a[aria-current='page'] { color: var(--ink); font-weight: 600; }
 .site-footer { border-top: 1px solid var(--line); margin-top: 3rem; padding: 2.5rem 0 3rem; }
 .footer-row { display: grid; gap: 0.5rem; }
 .footer-row p { margin: 0; max-width: 52rem; }
@@ -331,3 +331,8 @@ textarea { width: 100%; resize: vertical; }
 .place-groups > div { break-inside: avoid; margin-bottom: 1.5rem; }
 .place-groups h3 { font-size: 1.05rem; margin: 0 0 0.3rem; }
 .place-groups li { padding: 0.25rem 0; }
+.award table { margin-top: 1rem; max-width: 60rem; }
+.award td:first-child { width: 5rem; color: var(--muted); }
+.honours li { padding: 0.45rem 0; border-bottom: 1px solid var(--line); max-width: 46rem; display: flex; flex-wrap: wrap; gap: 0.2rem 0.8rem; align-items: baseline; }
+.award th { text-align: left; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 500; padding: 0.5rem 0.75rem 0.5rem 0; }
+.award .works td:nth-child(3) { display: table-cell; color: var(--muted); }

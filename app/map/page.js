@@ -20,10 +20,14 @@ export default function MapPage() {
       <WorldMap places={places} />
 
       <section className="section">
-        <h2>Save to the Google Maps list</h2>
+        <h2>Getting these into Google Maps</h2>
         <p className="muted" style={{ maxWidth: '46rem' }}>
-          Google only lets the signed-in owner add places to a saved list, so the hub cannot add them for you. Open a place below, choose Save, and pick the list. Each takes two taps.
+          Google does not let a website or any outside tool add places to a saved list; only the signed-in owner can, one place at a time. There are two ways to get the buildings into your Google Maps:
         </p>
+        <ol className="muted" style={{ maxWidth: '46rem' }}>
+          <li><strong>All at once, as a map.</strong> Download the KML above, open <a href="https://www.google.com/maps/d/" target="_blank" rel="noopener noreferrer">Google My Maps ↗</a>, choose Create a new map, then Import, and pick the file. All {places.length} buildings appear as pins, and the map shows in the Google Maps app under Saved → Maps.</li>
+          <li><strong>Into the saved list.</strong> Open a place below in Google Maps, choose Save and pick the list.</li>
+        </ol>
         <div className="place-groups">
           {byCountry.map(([country, list]) => (
             <div key={country}>

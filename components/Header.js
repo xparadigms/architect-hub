@@ -7,6 +7,7 @@ const NAV = [
   ['/buildings', 'Architecture'],
   ['/architects', 'Architects & Studios'],
   ['/movements', 'Movements'],
+  ['/awards', 'Awards'],
   ['/map', 'Map'],
   ['/latest', 'Latest'],
 ];

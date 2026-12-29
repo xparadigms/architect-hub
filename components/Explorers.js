@@ -21,27 +21,40 @@ export function BuildingsExplorer({ items }) {
   const [q, setQ] = useState('');
   const [era, setEra] = useState('All');
   const [type, setType] = useState('All');
+  const [country, setCountry] = useState('All');
   const [sort, setSort] = useState('featured');
   const [only3d, setOnly3d] = useState(false);
   const eras = ['Ancient', 'Pre-modern', 'Modern', 'Late Modern', 'Contemporary'];
   const types = useMemo(() => [...new Set(items.map((i) => i.type))].sort(), [items]);
+  const countries = useMemo(() => {
+    const n = {};
+    for (const i of items) n[i.country] = (n[i.country] || 0) + 1;
+    return Object.entries(n).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  }, [items]);
   const shown = useMemo(() => {
     const n = norm(q.trim());
     const list = items.filter(
-      (i) => (era === 'All' || i.era === era) && (type === 'All' || i.type === type) && (!only3d || i.model) &&
+      (i) => (era === 'All' || i.era === era) && (type === 'All' || i.type === type) && (country === 'All' || i.country === country) && (!only3d || i.model) &&
         (!n || norm(`${i.name} ${i.by} ${i.city} ${i.country} ${i.style} ${i.type}`).includes(n)),
     );
     if (sort === 'oldest') return [...list].sort((a, b) => a.year - b.year);
     if (sort === 'newest') return [...list].sort((a, b) => b.year - a.year);
     if (sort === 'az') return [...list].sort((a, b) => a.name.localeCompare(b.name));
     return list;
-  }, [items, q, era, type, sort, only3d]);
+  }, [items, q, era, type, country, sort, only3d]);
 
   return (
     <>
       <div className="filters">
         <div className="filter-top">
           <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search buildings, architects, cities…" aria-label="Search buildings" />
+          <label className="sort">
+            Country
+            <select value={country} onChange={(e) => setCountry(e.target.value)}>
+              <option value="All">All countries</option>
+              {countries.map(([c, n]) => <option key={c} value={c}>{c} ({n})</option>)}
+            </select>
+          </label>
           <label className="sort">
             Sort
             <select value={sort} onChange={(e) => setSort(e.target.value)}>
