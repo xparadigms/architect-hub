@@ -2740,7 +2740,7 @@ export const buildings = [
   {
     id: 'reichstag-dome', name: 'Reichstag Dome and Renovation', a: ['norman-foster'], by: 'Foster + Partners; original building by Paul Wallot (1894)',
     year: 1999, span: '1992–1999', city: 'Berlin', country: 'Germany', type: 'Government', era: 'Late Modern', style: 'High-tech renovation',
-    wiki: 'Reichstag dome', official: 'https://www.bundestag.de/en/',
+    wiki: 'Reichstag dome', official: 'https://www.bundestag.de/en/', pageMatch: 'dome|kuppel|cupola',
     facts: { Client: 'German Bundestag', 'Original building': 'Paul Wallot, completed 1894', Dome: 'Glass and steel, with two spiral ramps', 'Light device': 'Mirrored cone reflecting daylight into the chamber', Access: 'Free public entry to roof and dome' },
     summary: 'The rebuilding of Germany’s nineteenth-century parliament for the reunified country, crowned by a glass dome in which the public walks above the debating chamber.',
     sections: [
