@@ -1,5 +1,6 @@
 import Link from 'next/link';
-import { movements, getBuilding, getArchitect } from '@/lib/data';
+import Photo from '@/components/Photo';
+import { movements, getBuilding, getArchitect, imageFor } from '@/lib/data';
 
 export const metadata = { title: 'Movements and styles' };
 
@@ -19,8 +20,18 @@ export default function Movements() {
             <p>{m.summary}</p>
             <ul className="traits">{m.traits.map((t) => <li key={t}>{t}</li>)}</ul>
             {m.note && <p className="muted small">{m.note}</p>}
+            <div className="tiles">
+              {m.b.map((id) => {
+                const b = getBuilding(id);
+                return (
+                  <Link key={id} href={`/buildings/${id}`} className="tile">
+                    <Photo src={imageFor(b)?.thumb} alt="" label={b.name} ratio="3 / 2" />
+                    <span>{b.name}</span>
+                  </Link>
+                );
+              })}
+            </div>
             <p className="tags">
-              {m.b.map((id) => <Link key={id} href={`/buildings/${id}`}>{getBuilding(id).name}</Link>)}
               {m.a.map((id) => <Link key={id} href={`/architects/${id}`} className="tag-person">{getArchitect(id).name}</Link>)}
             </p>
           </li>

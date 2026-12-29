@@ -2,9 +2,9 @@ import Link from 'next/link';
 import Photo from './Photo';
 import { StudiedMark } from './StudyControls';
 
-export function BuildingCard({ b, index }) {
+export function BuildingCard({ b, index, href }) {
   return (
-    <Link href={`/buildings/${b.id}`} className="card">
+    <Link href={href || `/buildings/${b.id}`} className="card">
       <Photo src={b.img} alt={b.name} label={b.name} />
       <div className="card-body">
         <p className="eyebrow">
@@ -18,6 +18,7 @@ export function BuildingCard({ b, index }) {
           <span>{b.type}</span>
           <span>{b.style}</span>
           {b.deep && <span className="tag-accent">In-depth</span>}
+          {b.model && <span className="tag-accent">3D model</span>}
         </p>
       </div>
     </Link>

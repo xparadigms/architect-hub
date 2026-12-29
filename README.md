@@ -20,6 +20,8 @@ npm run build && npm start
 | `data/architects.js` | The 30 architects and studios. `works[].b` links a work to its analysis. |
 | `data/extras.js` | Movements, study tracks, glossary, reading list, news feeds, yearly calendar. |
 | `data/images.json` | Generated. Photo URLs resolved from Wikipedia; do not edit by hand. |
+| `data/gallery.json` | Generated. Several photographs per entry with captions, credits and licences. |
+| `models/` | Walkable 3D study models (three.js). `kit.js` is the modelling kit, `engine.js` the viewer, one file per building. |
 | `lib/feeds.js` | Fetches and parses the RSS/Atom feeds, and tags stories that mention someone in the hub. |
 | `lib/study.js` | Study progress, saved items and notes, kept in the browser's `localStorage`. |
 | `app/` | Pages: `/buildings`, `/architects`, `/movements`, `/latest`, `/study`. |
@@ -29,10 +31,25 @@ npm run build && npm start
 Add an entry to `data/buildings.js` or `data/architects.js` following the existing shape, then run:
 
 ```bash
-npm run images
+npm run images                       # lead photo for every entry
+npm run gallery                      # photo galleries for every entry (slow: Wikipedia rate-limits)
+npm run gallery -- b:villa-savoye    # or only the entries you changed
 ```
 
-This looks up the lead photo of each entry's `wiki` page title and rewrites `data/images.json`. Only files hosted on Wikimedia Commons are kept; entries without one show a typographic placeholder. Set `wiki: null` to skip the lookup.
+Photos come from the entry's Wikipedia article (`wiki`, or `page` if set) and optionally a Wikimedia Commons category (`commons`). Only files hosted on Commons are kept, each with its author and licence; entries without one show a typographic placeholder.
+
+## 3D models
+
+Five buildings have a study model: Sydney Opera House, Azabudai Hills, Barcelona Pavilion, Church of the Light and the Pantheon. They are schematic, built in code from approximate dimensions, not surveys.
+
+To add one, create `models/<name>.js` exporting `build(k)`, register it in `models/index.js` and `models/list.js`, and it appears on that building's page. A model returns:
+
+- `radius` (metres, sizes the camera and shadows) and `speed` (walking speed)
+- `lighting` overrides (sun direction, intensities, sky colours)
+- `views`: named viewpoints, each `orbit` or `walk`, with a note explaining what to look at
+- optional `toggles` (objects to show or hide) and `heightAt(x, z)` for terrain
+
+Geometry added with `walk: true` can be walked on; anything added without `solid: false` blocks movement. Append `?view=2` to a building URL to open a given viewpoint.
 
 ## News
 

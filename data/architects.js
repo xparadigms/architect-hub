@@ -1,5 +1,6 @@
 // 30 architects and studios. `wiki` is the English Wikipedia page title used to resolve a portrait.
-// Where no free portrait exists, `wiki` points to a signature work and `pictured` names it.
+// Where no free portrait exists, `wiki` points to a signature work and `pictured` names it;
+// `page` is then the person's own article, used for the photo gallery.
 // `works[].b` links a work to a building analysis in buildings.js.
 
 export const architects = [
@@ -53,7 +54,7 @@ export const architects = [
   },
   {
     id: 'jorn-utzon', name: 'Jørn Utzon', kind: 'Architect', life: '1918–2008', country: 'Denmark', base: 'Copenhagen / Mallorca',
-    wiki: 'Can Lis', pictured: 'Can Lis, Mallorca', website: 'https://utzoncenter.dk/', pritzker: 2003,
+    wiki: 'Can Lis', page: 'Jørn Utzon', pictured: 'Can Lis, Mallorca', website: 'https://utzoncenter.dk/', pritzker: 2003,
     tags: ['Modernism', 'Expressionism', 'Structure'],
     tagline: 'Platforms and floating roofs; the architect of the Sydney Opera House.',
     bio: 'The son of a naval architect, Utzon grew up around boat-building and learned to think in curved, buildable geometry. He won the Sydney Opera House competition in 1957 as a little-known 38-year-old, resigned from the project in 1966 and never saw it finished. His smaller Danish and Mallorcan works are among the most admired of the century.',
@@ -219,7 +220,7 @@ export const architects = [
   },
   {
     id: 'luis-barragan', name: 'Luis Barragán', kind: 'Architect', life: '1902–1988', country: 'Mexico', base: 'Mexico City',
-    wiki: 'Torres de Satélite', pictured: 'Torres de Satélite, Naucalpan', website: 'https://www.barragan-foundation.org/', pritzker: 1980,
+    wiki: 'Torres de Satélite', page: 'Luis Barragán', pictured: 'Torres de Satélite, Naucalpan', website: 'https://www.barragan-foundation.org/', pritzker: 1980,
     tags: ['Critical Regionalism', 'Colour', 'Minimalism'],
     tagline: 'Walls, colour, water and solitude.',
     bio: 'Trained as an engineer in Guadalajara, Barragán combined modernist abstraction with the walled courtyards, haciendas and strong colours of Mexico. He built relatively little, mostly houses and gardens, but his “emotional architecture” shaped Ando, Siza and many others.',
@@ -407,7 +408,7 @@ export const architects = [
   },
   {
     id: 'herzog-de-meuron', name: 'Herzog & de Meuron', kind: 'Studio', life: 'founded 1978 · Jacques Herzog and Pierre de Meuron, both b. 1950', country: 'Switzerland', base: 'Basel',
-    wiki: 'Tate Modern', pictured: 'Tate Modern, London', website: 'https://www.herzogdemeuron.com/', pritzker: 2001,
+    wiki: 'Tate Modern', page: 'Herzog & de Meuron', pictured: 'Tate Modern, London', website: 'https://www.herzogdemeuron.com/', pritzker: 2001,
     tags: ['Contemporary', 'Materiality', 'Adaptive reuse'],
     tagline: 'No house style, only a fresh material idea each time.',
     bio: 'Childhood friends from Basel who studied under Aldo Rossi at ETH Zurich, Herzog and de Meuron treat the building envelope as a field for experiment: stone in wire cages, printed concrete, inflated ETFE cushions, woven steel. Tate Modern made them the leading architects of reuse.',
@@ -448,7 +449,7 @@ export const architects = [
   },
   {
     id: 'sanaa', name: 'SANAA', kind: 'Studio', life: 'founded 1995 · Kazuyo Sejima b. 1956 and Ryue Nishizawa b. 1966', country: 'Japan', base: 'Tokyo',
-    wiki: 'Rolex Learning Center', pictured: 'Rolex Learning Center, Lausanne', website: 'https://www.sanaa.co.jp/', pritzker: 2010,
+    wiki: 'Rolex Learning Center', page: 'SANAA', pictured: 'Rolex Learning Center, Lausanne', website: 'https://www.sanaa.co.jp/', pritzker: 2010,
     tags: ['Minimalism', 'Contemporary', 'Transparency'],
     tagline: 'Thin, white, transparent and non-hierarchical.',
     bio: 'Sejima worked for Toyo Ito before founding her own office; Nishizawa joined her and together they formed SANAA. Their buildings look almost immaterial: very thin structure, curved glass, white surfaces and plans without a dominant centre or a main façade.',
@@ -615,7 +616,7 @@ export const architects = [
   },
   {
     id: 'lina-bo-bardi', name: 'Lina Bo Bardi', kind: 'Architect', life: '1914–1992', country: 'Italy / Brazil', base: 'São Paulo',
-    wiki: 'Lina Bo Bardi', website: 'https://institutobardi.org/', pritzker: null,
+    wiki: 'Lina Bo Bardi', commons: 'Lina Bo Bardi', website: 'https://institutobardi.org/', pritzker: null,
     tags: ['Modernism', 'Brutalism', 'Adaptive reuse'],
     tagline: 'Generous, rough, popular modernism for everyone.',
     bio: 'Trained in Rome and an editor at Domus, Bo Bardi emigrated to Brazil in 1946 and absorbed its popular culture. Her buildings are bold in structure and deliberately unpolished, designed around how ordinary people would occupy them. Recognition came largely after her death.',

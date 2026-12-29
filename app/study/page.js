@@ -1,5 +1,5 @@
 import { Glossary, ProgressSummary, SavedAndNotes, Tracks } from '@/components/StudyDesk';
-import { architects, buildings, tracks } from '@/lib/data';
+import { architects, buildings, tracks, imageFor } from '@/lib/data';
 import { glossary, reading } from '@/data/extras';
 
 export const metadata = { title: 'Study desk' };
@@ -17,7 +17,7 @@ export default function Study() {
       <section className="section">
         <h2>Study tracks</h2>
         <p className="muted">Ordered reading lists through the building analyses. Open one to see the sequence.</p>
-        <Tracks tracks={tracks} names={names} />
+        <Tracks tracks={tracks} names={names} thumbs={Object.fromEntries(buildings.map((b) => [b.id, imageFor(b)?.thumb || null]))} />
       </section>
 
       <section className="section">

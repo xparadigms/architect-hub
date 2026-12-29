@@ -27,7 +27,7 @@ function Stat({ n, of, label }) {
   );
 }
 
-export function Tracks({ tracks, names }) {
+export function Tracks({ tracks, names, thumbs = {} }) {
   const { state } = useStudy();
   return (
     <div className="tracks">
@@ -47,7 +47,10 @@ export function Tracks({ tracks, names }) {
             <ol>
               {t.b.map((id) => (
                 <li key={id} className={state.studied[`b:${id}`] ? 'done' : ''}>
-                  <Link href={`/buildings/${id}`}>{names[`b:${id}`]}</Link>
+                  <Link href={`/buildings/${id}`}>
+                    {thumbs[id] && <img src={thumbs[id]} alt="" loading="lazy" referrerPolicy="no-referrer" />}
+                    {names[`b:${id}`]}
+                  </Link>
                   {state.studied[`b:${id}`] && <span className="studied-mark">✓</span>}
                 </li>
               ))}

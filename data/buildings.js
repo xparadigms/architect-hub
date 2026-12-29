@@ -1,5 +1,7 @@
 // Building analyses. `a` lists architect ids from architects.js; `by` is the display credit.
 // `wiki` is the English Wikipedia page title used to resolve a photograph.
+// `page` (default: `wiki`) is the article whose photographs fill the gallery; `pageMatch` keeps only
+// photos whose file name or caption contains that text; `commons` adds a Wikimedia Commons category.
 // `deep: true` marks the long-form analyses.
 
 export const buildings = [
@@ -62,7 +64,7 @@ export const buildings = [
   {
     id: 'villa-savoye', name: 'Villa Savoye', a: ['le-corbusier'], by: 'Le Corbusier and Pierre Jeanneret',
     year: 1931, span: '1928–1931', city: 'Poissy', country: 'France', type: 'House', era: 'Modern', style: 'International Style',
-    wiki: 'Villa Savoye', official: 'https://www.villa-savoye.fr/en/',
+    wiki: 'Villa Savoye', commons: 'Villa Savoye', official: 'https://www.villa-savoye.fr/en/',
     facts: { Structure: 'Reinforced concrete frame', Status: 'UNESCO World Heritage, 2016' },
     summary: 'A white box raised on slender columns in a meadow outside Paris, and the built manifesto of the Five Points of a New Architecture.',
     sections: [
@@ -153,7 +155,7 @@ export const buildings = [
   {
     id: 'therme-vals', name: 'Therme Vals', a: ['peter-zumthor'], by: 'Peter Zumthor',
     year: 1996, span: '1993–1996', city: 'Vals', country: 'Switzerland', type: 'Baths', era: 'Contemporary', style: 'Minimalism',
-    wiki: 'Therme Vals', official: 'https://7132.com/en/thermal',
+    wiki: 'Therme Vals', commons: 'Therme Vals', official: 'https://7132.com/en/thermal',
     facts: { Material: 'About 60,000 slabs of local Valser quartzite', Structure: 'Concrete and stone composite walls', Setting: 'Built into the hillside under a grass roof' },
     summary: 'Thermal baths half-buried in an alpine slope, built from thin layers of the local stone, where bathing becomes a slow ritual of stone, water, steam and shadow.',
     sections: [
@@ -244,7 +246,7 @@ export const buildings = [
   {
     id: 'yoyogi-national-gymnasium', name: 'Yoyogi National Gymnasium', a: ['kenzo-tange'], by: 'Kenzo Tange; structural engineer Yoshikatsu Tsuboi',
     year: 1964, span: '1961–1964', city: 'Tokyo', country: 'Japan', type: 'Sports', era: 'Modern', style: 'Structural Expressionism',
-    wiki: 'Yoyogi National Gymnasium', official: null,
+    wiki: 'Yoyogi National Gymnasium', commons: 'Yoyogi National Gymnasium', official: null,
     facts: { Occasion: '1964 Tokyo Olympics', Structure: 'Suspended steel roof on main cables', Capacity: 'About 13,000 in the main arena' },
     summary: 'Two arenas with sweeping suspended roofs, built for the 1964 Olympics, that announced Japan’s return to the world stage.',
     sections: [
@@ -296,7 +298,7 @@ export const buildings = [
   {
     id: 'louvre-pyramid', name: 'Louvre Pyramid', a: ['im-pei'], by: 'I. M. Pei',
     year: 1989, span: '1983–1989', city: 'Paris', country: 'France', type: 'Museum', era: 'Late Modern', style: 'Late Modernism',
-    wiki: 'Louvre Pyramid', official: 'https://www.louvre.fr/en/explore/the-palace/the-pyramid',
+    wiki: 'Louvre Pyramid', commons: 'Louvre Pyramid', official: 'https://www.louvre.fr/en/explore/the-palace/the-pyramid',
     facts: { Height: 'About 21.6 m on a 35 m square base', Glazing: '673 glass panes', Client: 'President François Mitterrand' },
     summary: 'A glass pyramid in the main courtyard of the Louvre that is really the skylight of a large new underground entrance hall.',
     sections: [
@@ -309,7 +311,7 @@ export const buildings = [
   {
     id: 'sendai-mediatheque', name: 'Sendai Mediatheque', a: ['toyo-ito'], by: 'Toyo Ito; structural engineer Mutsuro Sasaki',
     year: 2001, span: '1995–2001', city: 'Sendai', country: 'Japan', type: 'Library', era: 'Contemporary', style: 'Contemporary',
-    wiki: 'Sendai Mediatheque', official: 'https://www.smt.jp/en/',
+    wiki: 'Sendai Mediatheque', commons: 'Sendai Mediatheque', official: 'https://www.smt.jp/en/',
     facts: { Structure: '13 lattice steel tubes and 7 steel sandwich plates', Plan: 'About 50 m square' },
     summary: 'A transparent library and media centre reduced to three elements: flat plates, hollow tubes and a glass skin.',
     sections: [
@@ -322,7 +324,7 @@ export const buildings = [
   {
     id: '21st-century-museum', name: '21st Century Museum of Contemporary Art', a: ['sanaa'], by: 'SANAA (Kazuyo Sejima + Ryue Nishizawa)',
     year: 2004, span: '1999–2004', city: 'Kanazawa', country: 'Japan', type: 'Museum', era: 'Contemporary', style: 'Minimalism',
-    wiki: '21st Century Museum of Contemporary Art, Kanazawa', official: 'https://www.kanazawa21.jp/en/',
+    wiki: '21st Century Museum of Contemporary Art, Kanazawa', commons: '21st Century Museum of Contemporary Art, Kanazawa', official: 'https://www.kanazawa21.jp/en/',
     facts: { Plan: 'Circle, 112.5 m in diameter', Enclosure: 'Continuous curved glass', Award: 'Golden Lion, Venice Biennale 2004' },
     summary: 'A low glass disc in a city park, with no front or back, in which galleries stand as separate white boxes with streets between them.',
     sections: [
@@ -348,7 +350,7 @@ export const buildings = [
   {
     id: 'cctv-headquarters', name: 'CCTV Headquarters', a: ['rem-koolhaas'], by: 'OMA (Rem Koolhaas and Ole Scheeren); engineering by Arup',
     year: 2012, span: '2002–2012', city: 'Beijing', country: 'China', type: 'Office tower', era: 'Contemporary', style: 'Contemporary',
-    wiki: 'CCTV Headquarters', official: 'https://www.oma.com/projects/cctv-headquarters',
+    wiki: 'CCTV Headquarters', commons: 'CCTV Headquarters', official: 'https://www.oma.com/projects/cctv-headquarters',
     facts: { Height: '234 m', Form: 'Continuous loop with a 75 m cantilever', Structure: 'Steel diagrid tube' },
     summary: 'A skyscraper bent into a loop: two leaning towers joined at the base and at the top by an overhang high above the ground.',
     sections: [
@@ -387,7 +389,7 @@ export const buildings = [
   {
     id: 'gando-primary-school', name: 'Gando Primary School', a: ['francis-kere'], by: 'Diébédo Francis Kéré',
     year: 2001, span: '1999–2001', city: 'Gando', country: 'Burkina Faso', type: 'School', era: 'Contemporary', style: 'Sustainable vernacular',
-    wiki: null, official: 'https://www.kerearchitecture.com/work/building/gando-primary-school-3',
+    wiki: null, page: 'Diébédo Francis Kéré', pageMatch: 'gando', official: 'https://www.kerearchitecture.com/work/building/gando-primary-school-3',
     facts: { Material: 'Compressed stabilised earth blocks', Roof: 'Raised metal sheet on steel bar trusses', Award: 'Aga Khan Award for Architecture, 2004' },
     summary: 'A village school built by its own community from local clay, kept cool without electricity by a roof that floats above the classrooms.',
     sections: [
@@ -426,7 +428,7 @@ export const buildings = [
   {
     id: 'villa-mairea', name: 'Villa Mairea', a: ['alvar-aalto'], by: 'Alvar and Aino Aalto',
     year: 1939, span: '1938–1939', city: 'Noormarkku', country: 'Finland', type: 'House', era: 'Modern', style: 'Organic Modernism',
-    wiki: 'Villa Mairea', official: 'https://www.villamairea.fi/en/',
+    wiki: 'Villa Mairea', commons: 'Villa Mairea', official: 'https://www.villamairea.fi/en/',
     facts: { Clients: 'Maire and Harry Gullichsen', Plan: 'L-shaped around a courtyard with pool and sauna' },
     summary: 'A country house in a pine forest that mixes white modernism with timber, rattan, turf and stone into an “experimental” collage.',
     sections: [
@@ -465,7 +467,7 @@ export const buildings = [
   {
     id: 'copenhill', name: 'CopenHill (Amager Bakke)', a: ['bjarke-ingels'], by: 'BIG; landscape by SLA',
     year: 2019, span: '2011–2019', city: 'Copenhagen', country: 'Denmark', type: 'Infrastructure', era: 'Contemporary', style: 'Contemporary',
-    wiki: 'Amager Bakke', official: 'https://www.copenhill.dk/en',
+    wiki: 'Amager Bakke', commons: 'Amager Bakke', official: 'https://www.copenhill.dk/en',
     facts: { Height: '85 m', Function: 'Waste-to-energy plant with a rooftop ski slope', Award: 'World Building of the Year, 2021' },
     summary: 'A waste-to-energy plant with a ski slope, hiking trail and climbing wall on its roof: public infrastructure turned into a public park.',
     sections: [

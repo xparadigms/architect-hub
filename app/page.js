@@ -2,7 +2,7 @@ import Link from 'next/link';
 import Photo from '@/components/Photo';
 import { ArchitectCard, BuildingCard } from '@/components/Cards';
 import { NewsItem } from '@/components/News';
-import { architects, buildings, movements, tracks, getBuilding, getArchitect, imageFor, buildingCard, architectCard } from '@/lib/data';
+import { architects, buildings, movements, tracks, getBuilding, getArchitect, imageFor, galleryFor, buildingCard, architectCard, MODELS } from '@/lib/data';
 import { getNews } from '@/lib/feeds';
 
 export const revalidate = 900;
@@ -26,6 +26,8 @@ export default async function Home() {
   const news = await getNews();
   const more = ['fallingwater', 'church-of-the-light', 'centre-pompidou', 'therme-vals', 'salk-institute', 'gando-primary-school'];
   const people = ['tadao-ando', 'heatherwick-studio', 'jorn-utzon', 'zaha-hadid'];
+  const band = ['pantheon', 'sagrada-familia', 'fallingwater', 'salk-institute', 'guggenheim-bilbao', 'taj-mahal', 'elbphilharmonie', 'yoyogi-national-gymnasium'];
+  const photoCount = [...buildings, ...architects].reduce((n, x) => n + galleryFor(x).length, 0);
   return (
     <>
       <section className="hero">
@@ -33,12 +35,23 @@ export default async function Home() {
           <p className="eyebrow">A study companion for architecture</p>
           <h1>Learn to read buildings. Keep up with what’s being built.</h1>
           <p className="lede">
-            {buildings.length} building analyses, {architects.length} architects and studios, {movements.length} movements and a live news feed, organised so you can study in order and track your progress.
+            {buildings.length} building analyses, {architects.length} architects and studios, {photoCount} photographs, {Object.keys(MODELS).length} walkable 3D models, {movements.length} movements and a live news feed, organised so you can study in order and track your progress.
           </p>
           <p className="hero-actions">
             <Link className="btn primary" href="/study#start">Start with ten buildings</Link>
             <Link className="btn" href="/latest">See the latest news</Link>
           </p>
+        </div>
+        <div className="band" aria-label="Buildings in the hub">
+          {band.map((id) => {
+            const b = getBuilding(id);
+            return (
+              <Link key={id} href={`/buildings/${id}`} className="tile">
+                <Photo src={imageFor(b)?.thumb} alt="" label={b.name} ratio="4 / 5" eager />
+                <span>{b.name}</span>
+              </Link>
+            );
+          })}
         </div>
       </section>
 
@@ -53,6 +66,17 @@ export default async function Home() {
         </div>
         <div className="grid section-gap">
           {more.map((id) => <BuildingCard key={id} b={buildingCard(getBuilding(id))} />)}
+        </div>
+      </section>
+
+      <section className="wrap section">
+        <div className="section-head">
+          <h2>Walk through in 3D</h2>
+          <Link href="/buildings">All buildings →</Link>
+        </div>
+        <p className="muted">Study models you can orbit or walk through at eye height, with guided viewpoints that explain what to look at.</p>
+        <div className="grid">
+          {Object.keys(MODELS).map((id) => <BuildingCard key={id} b={buildingCard(getBuilding(id))} href={`/buildings/${id}#model`} />)}
         </div>
       </section>
 

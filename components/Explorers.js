@@ -22,19 +22,20 @@ export function BuildingsExplorer({ items }) {
   const [era, setEra] = useState('All');
   const [type, setType] = useState('All');
   const [sort, setSort] = useState('featured');
+  const [only3d, setOnly3d] = useState(false);
   const eras = ['Ancient', 'Pre-modern', 'Modern', 'Late Modern', 'Contemporary'];
   const types = useMemo(() => [...new Set(items.map((i) => i.type))].sort(), [items]);
   const shown = useMemo(() => {
     const n = norm(q.trim());
     const list = items.filter(
-      (i) => (era === 'All' || i.era === era) && (type === 'All' || i.type === type) &&
+      (i) => (era === 'All' || i.era === era) && (type === 'All' || i.type === type) && (!only3d || i.model) &&
         (!n || norm(`${i.name} ${i.by} ${i.city} ${i.country} ${i.style} ${i.type}`).includes(n)),
     );
     if (sort === 'oldest') return [...list].sort((a, b) => a.year - b.year);
     if (sort === 'newest') return [...list].sort((a, b) => b.year - a.year);
     if (sort === 'az') return [...list].sort((a, b) => a.name.localeCompare(b.name));
     return list;
-  }, [items, q, era, type, sort]);
+  }, [items, q, era, type, sort, only3d]);
 
   return (
     <>
@@ -53,6 +54,12 @@ export function BuildingsExplorer({ items }) {
         </div>
         <Chips label="Era" options={eras} value={era} onChange={setEra} />
         <Chips label="Type" options={types} value={type} onChange={setType} />
+        <div className="chips">
+          <span className="chips-label">Explore</span>
+          <button type="button" className={only3d ? 'chip on' : 'chip'} aria-pressed={only3d} onClick={() => setOnly3d(!only3d)}>
+            With a walkable 3D model ({items.filter((i) => i.model).length})
+          </button>
+        </div>
       </div>
       <p className="muted small count" aria-live="polite">{shown.length} of {items.length} buildings</p>
       {shown.length ? (

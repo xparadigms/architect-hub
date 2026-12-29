@@ -2,9 +2,10 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import Photo from '@/components/Photo';
 import StudyControls from '@/components/StudyControls';
+import Gallery from '@/components/Gallery';
 import { BuildingCard } from '@/components/Cards';
 import { NewsItem } from '@/components/News';
-import { architects, getArchitect, imageFor, buildingsBy, movementsFor, buildingCard } from '@/lib/data';
+import { architects, getArchitect, imageFor, galleryFor, buildingsBy, movementsFor, buildingCard } from '@/lib/data';
 import { getNews } from '@/lib/feeds';
 
 export const revalidate = 900;
@@ -21,6 +22,7 @@ export default async function ArchitectPage({ params }) {
   if (!a) notFound();
   const img = imageFor(a);
   const analysed = buildingsBy(a.id);
+  const photos = galleryFor(a);
   const styles = movementsFor('a', a.id);
   const news = (await getNews()).items.filter((i) => i.topics.some((t) => t.type === 'architect' && t.id === a.id)).slice(0, 5);
   const host = a.website && new URL(a.website).hostname.replace(/^www\./, '');
@@ -93,6 +95,14 @@ export default async function ArchitectPage({ params }) {
           <StudyControls id={`a:${a.id}`} />
         </aside>
       </div>
+
+      {photos.length > 1 && (
+        <section className="section">
+          <h2>Work in photographs</h2>
+          <p className="muted">{photos.length} photographs from the Wikipedia article on {a.name}. Select one to enlarge and read its caption.</p>
+          <Gallery items={photos} subject={a.name} />
+        </section>
+      )}
 
       {analysed.length > 0 && (
         <section className="section">

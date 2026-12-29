@@ -2,8 +2,10 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import Photo from '@/components/Photo';
 import StudyControls from '@/components/StudyControls';
+import Gallery from '@/components/Gallery';
+import ModelViewer from '@/components/ModelViewer';
 import { ArchitectCard, BuildingCard } from '@/components/Cards';
-import { buildings, getBuilding, getArchitect, imageFor, movementsFor, tracksFor, formatYear, buildingCard, architectCard } from '@/lib/data';
+import { buildings, getBuilding, getArchitect, imageFor, galleryFor, movementsFor, tracksFor, formatYear, buildingCard, architectCard, MODELS } from '@/lib/data';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => buildings.map((b) => ({ id: b.id }));
@@ -17,6 +19,9 @@ export default async function BuildingPage({ params }) {
   const b = getBuilding((await params).id);
   if (!b) notFound();
   const img = imageFor(b);
+  const photos = galleryFor(b);
+  const model = MODELS[b.id];
+  const earth = `https://earth.google.com/web/search/${encodeURIComponent(`${b.name}, ${b.city}`)}`;
   const people = b.a.map(getArchitect);
   const styles = movementsFor('b', b.id);
   const inTracks = tracksFor(b.id);
@@ -41,6 +46,15 @@ export default async function BuildingPage({ params }) {
         )}
       </figure>
 
+      {photos.length > 1 && (
+        <section className="photos" aria-label="Photographs">
+          <p className="eyebrow">{photos.length} photographs · select one to enlarge</p>
+          <Gallery items={photos} subject={b.name} />
+        </section>
+      )}
+
+      {model && <ModelViewer id={b.id} name={b.name} about={model} />}
+
       <div className="detail">
         <div className="prose">
           <p className="summary">{b.summary}</p>
@@ -62,7 +76,9 @@ export default async function BuildingPage({ params }) {
               <div key={k}><dt>{k}</dt><dd>{v}</dd></div>
             ))}
           </dl>
+          {model && <a className="btn primary block" href="#model">Walk through the 3D model ↑</a>}
           {b.official && <a className="btn block" href={b.official} target="_blank" rel="noopener noreferrer">Official site ↗</a>}
+          <a className="btn block" href={earth} target="_blank" rel="noopener noreferrer">See the real site in Google Earth ↗</a>
           {styles.length > 0 && (
             <div className="side-block">
               <h3>Movements</h3>
