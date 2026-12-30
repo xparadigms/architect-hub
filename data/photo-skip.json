@@ -11,7 +11,7 @@
  "qatar-national-library": "^(?!.*(Library|QNL))",
  "national-gallery-east-building": "West Building|Murillo|Canova|Sacramento|Jocelyn|Pannini|Ekko|rotunda|Gogh|Venus",
  "ibere-camargo-foundation": "IBPA",
- "soulages-museum": "Dançaires|trait manquant|^Shapes|^Sky|special effects",
+ "soulages-museum": "Dançaires|trait manquant|^Shapes|^Sky|special effects|Curiosity",
  "leeum-museum": "Bellayogi|Urinal",
  "mmca-seoul": "Deoksugung|Jeongdong|Seokjo|April Showers",
  "moca-los-angeles": "Geffen|PacificDesignCenter|LAFMS|Betrothal",
@@ -43,5 +43,10 @@
  "national-museum-of-qatar": "Bedouin tent",
  "iim-ahmedabad": "Performance|Prime Minister|Chaos",
  "philharmonie-de-paris": "Wikimania",
- "shenzhen-stock-exchange": "Exhibition Hall"
+ "shenzhen-stock-exchange": "Exhibition Hall",
+ "council-house-2": "from CH2",
+ "teatro-oficina": "PINT|Stk 00|Martinez Corrêa",
+ "casa-das-artes-porto": "Famalicão|Girl Head",
+ "maison-a-bordeaux": "Bosc|Couturier|Sainte-Colombe|Machines à coudre",
+ "german-pavilion-expo-67": "Stuttgart"
 }

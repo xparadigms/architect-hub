@@ -19,6 +19,7 @@
 // Usage: npm run gallery:fill            (all buildings under MINIMUM)
 //        npm run gallery:fill -- b:podo-hotel b:jongmyo
 //        npm run gallery:fill -- --second    (repeat run: skips the file-name prefix and nearby lookups)
+//        npm run gallery:fill -- --search-only  (repeat run: only the Commons name search, tried up to four times each)
 //        npm run gallery:fill -- --patient   (keeps retrying the Commons search when it is overloaded; slower)
 import { readFile, writeFile } from 'node:fs/promises';
 import { buildings } from '../data/buildings.js';
@@ -30,7 +31,7 @@ const TARGET = 10; // sources are tried until a building has this many
 const MAX = 14;
 const MIN_WIDTH = 800;
 const GAP = 6500; // ms between requests
-const PATIENT = process.argv.includes('--patient');
+const PATIENT = process.argv.includes('--patient') || process.argv.includes('--search-only');
 const SKIP = /logo|icon|\bbus\b|minibus|navette|tram\b|\bmap\b|_map|map_|plan\b|floor.?plan|diagram|drawing|flag|signature|coat.of.arms|stamp|locator|medal|banknote|portrait|\.svg|\.gif|\.pdf|\.djvu|\.webm|\.ogv|\.tif/i;
 const FILE = new URL('../data/gallery.json', import.meta.url);
 const coords = JSON.parse(await readFile(new URL('../data/coords.json', import.meta.url), 'utf8').catch(() => '{}'));
@@ -103,7 +104,7 @@ const pages = (j) => (j?.query?.pages || []).sort((x, y) => (x.index || 0) - (y.
 // Each helper is one request with the image details attached.
 // Commons full-text search is often overloaded and answers "too busy"; it then returns null.
 // After three refusals in a row it is skipped, and tried again only every tenth time.
-// With --patient every search is instead tried twice, 20 seconds apart.
+// With --patient every search is instead tried up to four times.
 let busy = 0, skipped = 0;
 async function search(q) {
   if (!PATIENT && busy >= 3 && ++skipped % 10) return null;
@@ -111,8 +112,8 @@ async function search(q) {
     const j = await api('commons.wikimedia.org', { action: 'query', generator: 'search', gsrsearch: q, gsrnamespace: '6', gsrlimit: '50', ...II });
     busy = j?.error ? busy + 1 : 0;
     if (!j?.error) return pages(j).map(photoOf).filter(Boolean);
-    if (!PATIENT || attempt >= 1) return null;
-    await sleep(20000);
+    if (!PATIENT || attempt >= 3) return null;
+    await sleep(10000);
   }
 }
 // Files directly in a category, plus the names of its subcategories. This listing is always available.
@@ -174,7 +175,8 @@ for (const b of buildings) {
   if (kept.length) gallery[key] = kept; else delete gallery[key];
 }
 if (pruned) { await writeFile(FILE, JSON.stringify(gallery, null, 1) + '\n'); console.log(`${pruned} photos removed by the photo rules`); }
-const SECOND = process.argv.includes('--second'); // a repeat run: skip the two sources least likely to change
+const SEARCH_ONLY = process.argv.includes('--search-only'); // only the Commons name search, retried patiently
+const SECOND = SEARCH_ONLY || process.argv.includes('--second'); // a repeat run: skip the two sources least likely to change
 const only = process.argv.slice(2).filter((a) => a.startsWith('b:'));
 const todo = buildings.filter((b) => (only.length ? only.includes(`b:${b.id}`) : (gallery[`b:${b.id}`] || []).length < MINIMUM));
 console.log(`${todo.length} buildings to top up`);
@@ -215,7 +217,7 @@ for (const b of todo) {
   };
   const notes = [];
   let e = item[qid[b.id]];
-  if (!e && (e = await findItem(b))) notes.push(`item ${e.id} by name`);
+  if (!e && !SEARCH_ONLY && (e = await findItem(b))) notes.push(`item ${e.id} by name`);
   const names = namesFor(b, e);
   // Loose sources must name the building in the file name and mention its city or architect somewhere
   // (title, description or categories), so that "Tower of Winds" does not pull in the one in Athens.
@@ -223,6 +225,10 @@ for (const b of todo) {
   const native = names.filter((n) => /[\u3040-\u9fff\uac00-\ud7af]/.test(n));
   const named = (p) => matches(p.title, names) && (matches(p.title, native) || places.some((x) => (CTX.get(p) || '').includes(x)));
   const nearName = (p) => matches(p.title, names);
+  // Search results: the building's full name may be in the description or categories instead of the
+  // file name. Accept that when the city or architect is mentioned as well.
+  const full = [plain(b.name), b.name.match(/\(([^)]{6,})\)/)?.[1], b.wiki, b.commons, ...Object.values(e?.labels || {}).map((l) => l.value)].filter(Boolean).map(squash).filter((n) => n.length >= 8 || /[\u3040-\u9fff\uac00-\ud7af]/.test(n));
+  const described = (p) => { const c = CTX.get(p) || ''; return full.some((n) => c.includes(n)) && (native.some((n) => c.includes(n)) || places.some((x) => c.includes(x))); };
   const site = e?.sitelinks?.commonswiki?.title;
   const cat = b.commons || (site?.startsWith('Category:') ? site.slice(9) : null) || claim(e, 'P373');
 
@@ -242,7 +248,8 @@ for (const b of todo) {
     }
     return n;
   };
-  if (cat) notes.push(`category ${await fromCategory(cat)}`);
+  if (SEARCH_ONLY) notes.push('search only');
+  else if (cat) notes.push(`category ${await fromCategory(cat)}`);
   else if (!e && /\S\s+\S/.test(plain(b.name)) && plain(b.name).length >= 10) {
     // No article: try a Commons category named after the building, and accept it only when
     // at least half of its photos mention the building's city or architect.
@@ -251,12 +258,12 @@ for (const b of todo) {
     if (photos.length && inPlace.length >= photos.length / 2) add(photos, fits);
     if (photos.length) notes.push(`category by name ${inPlace.length}/${photos.length}`);
   }
-  if (e && have.length < TARGET) {
+  if (e && have.length < TARGET && !SEARCH_ONLY) {
     const p18 = (e.claims?.P18 || []).map((c) => c.mainsnak?.datavalue?.value).filter(Boolean).map((f) => `File:${f}`);
     const got = [...(have.length ? [] : await byTitles(p18)), ...((await search(`haswbstatement:P180=${e.id}`)) || [])];
     add(got, fits); notes.push(`depicts ${got.length}`);
   }
-  if (have.length < TARGET) {
+  if (have.length < TARGET && !SEARCH_ONLY) {
     // Photos used in the building's own articles: English first, then the local language, then others.
     const links = e?.sitelinks || {};
     const title = (l) => links[`${l}wiki`]?.title || (l === 'en' ? b.wiki : null);
@@ -268,9 +275,10 @@ for (const b of todo) {
   }
   if (have.length < TARGET) {
     const local = { France: 'fr', Germany: 'de', Spain: 'es', Portugal: 'pt', Brazil: 'pt', Italy: 'it', Chile: 'es', Mexico: 'es', Denmark: 'da', Finland: 'fi' }[b.country];
-    const terms = [...new Set([plain(b.name), e?.labels?.ko?.value, e?.labels?.ja?.value, e?.labels?.zh?.value, e?.labels?.[local]?.value].filter(Boolean))];
+    const alias = b.name.match(/\(([^)]{6,})\)/)?.[1];
+    const terms = [...new Set([plain(b.name), alias, e?.labels?.ko?.value, e?.labels?.ja?.value, e?.labels?.zh?.value, e?.labels?.[local]?.value].filter(Boolean))];
     const got = await search(terms.map((t) => `"${t.replace(/"/g, '')}"`).join(' OR '));
-    const before = have.length; add(got || [], (p) => named(p) && fits(p)); notes.push(got ? `name ${have.length - before}/${got.length}` : 'search busy');
+    const before = have.length; add(got || [], (p) => (named(p) || described(p)) && fits(p)); notes.push(got ? `name ${have.length - before}/${got.length}` : 'search busy');
     if (have.length < 7 && !SECOND) {
       for (const t of terms.filter((t, i) => i === 0 || /[\u3040-\u9fff\uac00-\ud7af]/.test(t)).slice(0, 2)) {
         if (have.length >= 7) break;
